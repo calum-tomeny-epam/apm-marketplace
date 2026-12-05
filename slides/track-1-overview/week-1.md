@@ -476,7 +476,7 @@ Step 5 is what makes this an experiment rather than tinkering. Fill in the first
 </div>
 <div>
 
-<div class="sc"><span class="sc-n">6</span><div><span class="sc-where">Editor · NOTES.md, change log</span><code>| 1 | 0.1.0 | Restate the goal after reading the issue | One line, before any planning | It did |</code></div></div>
+<div class="sc"><span class="sc-n">6</span><div><span class="sc-where">Editor · NOTES.md, change log</span><code>| 0.1.0 | Restate the goal after reading the issue | One line, before any planning | It did |</code></div></div>
 
 <div class="sc"><span class="sc-n">7</span><div><span class="sc-where">Terminal · island-hopper, clear the run</span><code>git restore .</code><code>git clean -fd</code><code>git switch main</code><code>git branch -D issue-1</code></div></div>
 
