@@ -115,7 +115,7 @@ apm install ../apm-marketplace/packages/<github-user>-delivery-pack --target cla
 
 After you edit the pack, run the same command again to pick up the changes. Then start a new Claude Code session, so it loads the new version.
 
-**Trying a partner's pack** (week 3): their pack isn't in the marketplace yet, so install it from their fork. Both packs provide `/deliver-item`, so use a second clone of your island-hopper fork and keep your own setup untouched. From the folder that holds both your forks:
+**Trying someone else's pack** (optional): their pack isn't in the marketplace yet, so install it from their fork. Both packs provide `/deliver-item`, so use a second clone of your island-hopper fork and keep your own setup untouched. From the folder that holds both your forks:
 
 ```sh
 git clone https://github.com/<their-github-user>/apm-marketplace partner-marketplace
