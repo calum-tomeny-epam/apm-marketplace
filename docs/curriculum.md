@@ -247,10 +247,13 @@ In week 1, your pack's folder held `plan.md`, `tasks.md`, `report.md` and `verif
   report.md           Now with run details at the top, and an evidence type for every criterion
   ledger.md           Now written as it goes: a row as each stage ends, with the time (block B)
   verify.log          As in week 1
-  screenshots/        Now required: one per visible criterion, at desktop size and 320 px wide (block C)
+  screenshots/        Now required: runtime evidence, as island-hopper's AGENTS.md describes it:
+                      one screenshot per visible criterion, at desktop size and 320 px wide (block C)
   video/              Now required: a walkthrough a person can follow, at both sizes (block C)
   transcript.md       New: the audit trail, the session itself, saved with /export after the run (block E)
 ```
+
+The list is the course's contract: every pack leaves it, on any project. Only the runtime evidence depends on the project, and island-hopper's `AGENTS.md` says how to make it there: screenshots and a video, from `npm run evidence`.
 
 Everything but the last line is evidence that the feature works. `transcript.md` is different: it's the **audit trail**, the one record of the run that neither the agent nor the pack wrote. It shows what was really run, where you stepped in, and whether the pack asked or guessed, so the report and ledger can be checked against it.
 
@@ -358,7 +361,7 @@ Write your spec for someone else on the course, who can only ask you on the issu
 
    Only `npm run evidence` uses these files, so your tests stay as fast as they were. Check it by recording the example again and watching it: can you read every caption, and see each click land? Then run `npm run verify`: it must still pass.
 4. 📤 **Commit the fix to your fork's `main`** (`git commit -m "Pace the evidence videos"`, then `git push`). It's a fix to the project's tooling, not a run, so it belongs on `main`: every run from now on starts from it.
-5. **Teach your pack to record runtime evidence.** After `verify` passes, it writes a walkthrough, `tests/evidence/issue-<s>.spec.ts`, with one moment for each criterion a person can see. At each one, `caption()` names the criterion, `highlight()` outlines the element that proves it, and `shot()` saves a screenshot. The walkthrough is part of the change, so it goes in the implementation commit. Then the pack runs `npm run evidence -- tests/evidence/issue-<s>.spec.ts` and cites the screenshots and video as `runtime` evidence.
+5. **Teach your pack to record runtime evidence.** After `verify` passes, it writes a walkthrough, `tests/evidence/issue-<s>.spec.ts`, with one moment for each criterion a person can see. At each one, `caption()` names the criterion, `highlight()` outlines the element that proves it, and `shot()` saves a screenshot. The walkthrough is part of the change, so it goes in the implementation commit. island-hopper's `AGENTS.md` says to commit it "with the evidence", but only `.verification/` may change after the implementation commit, so the course's rule wins: put it in your pack, or it will follow `AGENTS.md` and break the commit order. Then the pack runs `npm run evidence -- tests/evidence/issue-<s>.spec.ts` and cites the screenshots and video as `runtime` evidence.
 6. **Watch your own video.** Can you read every caption? Does each frame show what its caption says? A caption is the agent's claim. The frame under it is the evidence.
 7. **Keep the tests.** A video shows it worked once. A test shows it keeps working. The strongest rows cite both. A row with only runtime evidence says why no test can do the job, such as how something looks at 320 px.
 

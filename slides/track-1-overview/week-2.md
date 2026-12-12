@@ -444,33 +444,37 @@ If it starts suggesting how to build the feature, it's doing the pack's job. Fix
 <div class="pf">
 <div class="pf-steps">
 
+<div class="label">Every pack, on any project</div>
 <div class="pf-step"><span class="pf-n">📄</span><div><strong><code>report.md</code></strong> Run details, then one row per criterion: result, evidence type, evidence</div></div>
 <div class="pf-step"><span class="pf-n">🕒</span><div><strong><code>ledger.md</code></strong> What happened and when, written as it goes: the pack's memory between sessions</div></div>
 <div class="pf-step"><span class="pf-n">✅</span><div><strong><code>verify.log</code></strong> The full output of the project's <code>verify</code></div></div>
-<div class="pf-step uses"><span class="pf-n">🎬</span><div><strong>Screenshots and video</strong> The feature in the running app, desktop and 320 px, paced so a person can follow</div><span class="pf-tag">now required</span></div>
+<div class="pf-step"><span class="pf-n">📐</span><div><strong><code>plan.md</code>, <code>tasks.md</code></strong> Written before any code, as in week 1</div></div>
+<div class="pf-step uses"><span class="pf-n">🎬</span><div><strong>Runtime evidence</strong> The feature in the running app, made the way the project's <code>AGENTS.md</code> says</div><span class="pf-tag">now required</span></div>
 <div class="pf-step uses"><span class="pf-n">💬</span><div><strong><code>transcript.md</code></strong> The audit trail: the session itself, to check the report and ledger against</div><span class="pf-tag">new this week</span></div>
 
 </div>
 <div class="pf-side">
 
 <div class="pf-card">
-<div class="pf-title">Three kinds of evidence</div>
-<div class="pf-row"><strong>test</strong> Proves it keeps working: it fails when the behaviour breaks</div>
-<div class="pf-row"><strong>runtime</strong> Shows it really works in the app, once, as a person sees it</div>
-<div class="pf-row"><strong>static</strong> Lint and type checks, from <code>verify.log</code></div>
+<div class="pf-title">How island-hopper's <code>AGENTS.md</code> says to make each kind</div>
+<div class="pf-row"><strong>test</strong> Fails when the behaviour breaks. Tests in <code>tests/</code>, cited by the report</div>
+<div class="pf-row"><strong>runtime</strong> Screenshots and a paced video, desktop and 320 px, from <code>npm run evidence</code></div>
+<div class="pf-row"><strong>static</strong> Lint and type checks, in <code>verify.log</code></div>
 </div>
 
 <div class="pf-card out">
 <div class="pf-title">All of it, in git</div>
-<div class="pf-row"><strong>Two commits</strong> The code and tests, then the evidence. After the code's SHA, only <code>.verification/</code> may change</div>
-<div class="pf-row"><strong>Checked in git</strong> The pack checks what <code>git ls-tree</code> lists, not what's on disk, and stops if anything is missing</div>
+<div class="pf-row"><strong>Two commits</strong> The code, tests and walkthrough, then the evidence. After the code's SHA, only <code>.verification/</code> may change</div>
+<div class="pf-row"><strong>Checked in git</strong> The pack checks what <code>git ls-tree</code> lists, not what's on disk</div>
 </div>
 
 </div>
 </div>
 
 <!--
-~3:00. All of this lives in .verification/issue-<n>/ on the delivery branch. The full list is the Required section of Improving your pack.
+~3:00. Two layers. The left is the contract: what every pack leaves on any project, from the Required section of Improving your pack. The right is island-hopper's AGENTS.md: how to make each kind of evidence in this repository. On another project, the left stays the same and the right changes.
+The tests are evidence too, the strongest kind, but they live in the code, not in .verification/: the report points at them.
+The walkthrough (tests/evidence/issue-<s>.spec.ts) goes in the implementation commit. island-hopper's AGENTS.md says to commit it "with the evidence", but only .verification/ may change after the implementation commit, so the course's rule wins: put it in your pack.
 A video doesn't replace a test. It shows one run, one path. It can't show what you can't see: "Postcard copied." on screen doesn't prove what's on the clipboard. A row with only a video says why no test can do the job.
 The transcript is the odd one out: it's not evidence that a criterion is met. It's the audit trail, the one record neither the agent nor the pack wrote, so it shows what was really run, where you stepped in, and whether the pack asked or guessed. Required once, for block E's first run.
 The ledger is also the pack's memory. Next week another spec's author may answer a day later, when the session is long gone: a new session reads the ledger and carries on from the last finished step. Block D teaches the pack to write "waiting" and stop. Never delete a row: a run that didn't count stays, marked with why.
