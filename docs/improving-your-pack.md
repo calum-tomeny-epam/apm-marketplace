@@ -117,7 +117,7 @@ All optional. Each one is a small addition to your pack, and most are things pro
 
 ### 🧩 Build it better
 
-- **Split it into skills.** Give each stage its own skill (`read-issue`, `plan-tests`, `verify`, `write-evidence`, `reflect`), and have `deliver-item` call them in order. List each new folder under `includes:` in `apm.yml`.
+- **Split it into skills.** Give each stage its own skill (`read-issue`, `plan-tests`, `verify`, `write-evidence`, `reflect`), and have `deliver-item` call them in order. List each new folder under `includes:` in `apm.yml`. It earns 🧩 Modular. `/grill-spec` doesn't count, because it isn't part of the delivery.
 - **Add a reviewer agent.** A second agent reads only the diff and the report, and challenges every claim.
 - **Try it on another repository.** Write an `AGENTS.md` for another repository you know, such as a small backend or a client project, and see whether your pack delivers an issue there without changes.
 - **Add human checkpoints.** Pause for approval after the plan, and again before anything leaves the machine.

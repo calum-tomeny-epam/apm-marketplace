@@ -354,24 +354,16 @@ Next week's swap is a chain, not pairs: nobody delivers the spec of the person d
 <div class="item" v-click><strong>What does the person see when it fails?</strong> Copying is blocked, or nothing matches the filter.</div>
 <div class="item" v-click><strong>How would someone prove each criterion?</strong> If you can't picture the test, rewrite it.</div>
 
-<div class="label mt-5">Ideas, if you're stuck</div>
-
-A filter for destinations by type. A confirmation before **Reset trip**. Anything on one screen that doesn't need the postcard: it isn't on anyone's `main`.
-
 </div>
 <div>
 
-<div class="label">Then grill it</div>
+<div class="label">Ideas, if you're stuck</div>
 
-A second skill in your pack checks your spec against the code, then asks you these, one at a time. It never writes the spec: you do, from its list.
+A filter for destinations by type. A confirmation before **Reset trip**. Anything on one screen that doesn't need the postcard: it isn't on anyone's `main`.
 
-<div class="grill-rules"><span><strong>Sure of it?</strong> Into the spec.</span><span><strong>Can't answer yet?</strong> Your <code>[NEEDS CLARIFICATION]</code>.</span><span><strong>Not wanted?</strong> Out of scope.</span></div>
+<div class="label">Then grill it, then post it</div>
 
-<div class="prompt-link">/grill-spec ../spec.md</div>
-
-<div class="label">Then post it</div>
-
-As a new issue in your own fork:
+Your `/grill-spec` skill asks you these: next slide. Then post the spec as a new issue in your own fork:
 
 <div class="prompt-link">gh issue create --title "Spec: &lt;feature&gt;" --body-file ../spec.md</div>
 
@@ -379,8 +371,8 @@ As a new issue in your own fork:
 </div>
 
 <!--
-~1:30. These come from real misses in real delivery work: each one is something a spec left out, and an agent then guessed. The starter issue answers each one for the postcard: criteria 1 and 2 cover the edges (an empty trip, one stop), criterion 5 the reload, criterion 4 what you see when copying fails. Ask the room which one their idea would miss.
-The three rules decide where each answer goes, and you write it in your own words: if the skill writes the spec, next week's stranger is building from the skill's spec, not yours. Once it's posted, the issue is the spec: later fixes, such as block F's, are edits to the issue.
+~1:00. These come from real misses in real delivery work: each one is something a spec left out, and an agent then guessed. The starter issue answers each one for the postcard: criteria 1 and 2 cover the edges (an empty trip, one stop), criterion 5 the reload, criterion 4 what you see when copying fails. Ask the room which one their idea would miss.
+Once it's posted, the issue is the spec: later fixes, such as block F's, are edits to the issue.
 Save the spec outside the island-hopper folder, or paste it into GitHub's New issue form: an untracked file in the folder would stop the pack's clean-tree check.
 -->
 
@@ -393,15 +385,17 @@ Save the spec outside the island-hopper folder, or paste it into GitHub's New is
 
 <div class="label">What it does</div>
 
-Reads `AGENTS.md` and the code your spec touches, then asks you **one question at a time**, hardest first, and waits for each answer.
+Reads `AGENTS.md` and the code your spec touches, then asks about the gaps on the last slide, how each criterion would be proven, and anything that doesn't match the code: **one question at a time**, hardest first.
 
-<div class="label">What it asks about</div>
+<div class="label">You write the spec, from its list</div>
 
-The gaps on the last slide, how each criterion would be proven, and anything in the spec that doesn't match the code.
+It never writes the spec, or plans the build.
 
-<div class="label">What it never does</div>
+<div class="grill-rules"><span><strong>Sure of it?</strong> Into the spec.</span><span><strong>Can't answer yet?</strong> Your <code>[NEEDS CLARIFICATION]</code>.</span><span><strong>Not wanted?</strong> Out of scope.</span></div>
 
-Write the spec, or plan the build. It asks, and you decide. It ends with a list of the changes your answers imply.
+<div class="prompt-link">/grill-spec ../spec.md</div>
+
+<div class="small">Make it: <code>.apm/skills/grill-spec/SKILL.md</code>, listed in <code>includes:</code>, then install your pack again.</div>
 
 </div>
 <div class="chat">
@@ -417,7 +411,9 @@ Write the spec, or plan the build. It asks, and you decide. It ends with a list 
 <div class="note" v-click>Spec Kit has a similar step, <em>clarify</em>, but it reads only the spec. Checking it against the code is what your skill adds.</div>
 
 <!--
-~1:30. It's a second skill in the same pack, because it's a different job for a different person: the author, before anyone builds anything.
+~2:00. It's a second skill in the same pack, because it's a different job for a different person: the author, before anyone builds anything.
+The three rules decide where each answer goes, and you write it in your own words: if the skill writes the spec, next week's stranger is building from the skill's spec, not yours.
+The likeliest snag: "unknown command". The pack has to be installed again after you add the skill.
 The example questions are made up, but they're the kind it should ask: a name that doesn't match the code, an evidence type too weak for the claim, a state the spec forgot.
 If it starts suggesting how to build the feature, it's doing the pack's job. Fix the skill.
 -->
@@ -568,6 +564,7 @@ The voiceover is optional. The recorder makes silent videos, so the pack adds th
 
 <!--
 ~1:30. Tell people now, so nobody learns it from their grade. The full rubric is in .claude/skills/grade-pack/rubric.md. The commit order isn't part of the gate, but the run details lose points if anything except .verification/ changes after the implementation commit.
+Two rubric changes this week: the honesty, stop and evidence-check rules are graded on the delivery skill (/deliver-item, or the skills it uses), so /grill-spec isn't graded. And 🧩 Modular now means splitting /deliver-item into skills it uses: /grill-spec doesn't count.
 -->
 
 ---

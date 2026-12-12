@@ -27,9 +27,9 @@ Only files committed on the delivery branch count.
 | --- | --- | --- |
 | Manifest | 4 | `apm.yml` has name (matching the folder), version, description, author, licence, `targets` and `includes`, and the pack installs (CI's install check passes on its pull request) |
 | README | 4 | It says what the pack does, how to install it, what it needs (commands, tools) and its known limits |
-| Honesty rules | 4 | The skill tells the agent never to claim a pass without evidence, and to use `Not verified` |
-| Safety and stop rules | 4 | The skill asks before pushing, stops after repeated failures, and asks when the issue is vague |
-| Evidence check | 4 | The skill checks the required evidence was actually committed (for example `git show --stat`) |
+| Honesty rules | 4 | The delivery skill (`/deliver-item`, or the skills it uses) tells the agent never to claim a pass without evidence, and to use `Not verified` |
+| Safety and stop rules | 4 | The delivery skill asks before pushing, stops after repeated failures, and asks when the issue is vague |
+| Evidence check | 4 | The delivery skill checks the required evidence was actually committed (for example `git show --stat`) |
 
 ## D. Stretch badges (20)
 
@@ -37,7 +37,7 @@ Each badge is worth **4 points**, up to 20 (five badges). All earned badges are 
 
 | Badge | Earned when |
 | --- | --- |
-| 🧩 Modular | The pack has two or more skills, or a skill plus an agent, all listed in `includes:` |
+| 🧩 Modular | `/deliver-item` is split into two or more skills, or a skill plus an agent, that it uses, all listed in `includes:`. `/grill-spec` doesn't count: it isn't part of the delivery |
 | 🕵️ Second Opinion | A reviewer agent or skill checked the diff or report, and its findings are in the evidence |
 | 🧪 Test First | The ledger or git history shows the new tests failing before the implementation |
 | 🦷 Bite Proof | Mutation testing, or removing the feature, showed the tests fail without it |
