@@ -354,16 +354,18 @@ Next week's swap is a chain, not pairs: nobody delivers the spec of the person d
 <div class="item" v-click><strong>What does the person see when it fails?</strong> Copying is blocked, or nothing matches the filter.</div>
 <div class="item" v-click><strong>How would someone prove each criterion?</strong> If you can't picture the test, rewrite it.</div>
 
-</div>
-<div>
-
-<div class="label">Ideas, if you're stuck</div>
+<div class="label mt-5">Ideas, if you're stuck</div>
 
 A filter for destinations by type. A confirmation before **Reset trip**. Anything on one screen that doesn't need the postcard: it isn't on anyone's `main`.
 
+</div>
+<div>
+
 <div class="label">Then grill it</div>
 
-A second skill in your pack checks your spec against the code, then asks you these, one question at a time, hardest first. It never writes the spec: you do.
+A second skill in your pack checks your spec against the code, then asks you these, one at a time. It never writes the spec: you do, from its list.
+
+<div class="grill-rules"><span><strong>Sure of it?</strong> Into the spec.</span><span><strong>Can't answer yet?</strong> Your <code>[NEEDS CLARIFICATION]</code>.</span><span><strong>Not wanted?</strong> Out of scope.</span></div>
 
 <div class="prompt-link">/grill-spec ../spec.md</div>
 
@@ -378,6 +380,7 @@ As a new issue in your own fork:
 
 <!--
 ~1:30. These come from real misses in real delivery work: each one is something a spec left out, and an agent then guessed. The starter issue answers each one for the postcard: criteria 1 and 2 cover the edges (an empty trip, one stop), criterion 5 the reload, criterion 4 what you see when copying fails. Ask the room which one their idea would miss.
+The three rules decide where each answer goes, and you write it in your own words: if the skill writes the spec, next week's stranger is building from the skill's spec, not yours. Once it's posted, the issue is the spec: later fixes, such as block F's, are edits to the issue.
 Save the spec outside the island-hopper folder, or paste it into GitHub's New issue form: an untracked file in the folder would stop the pack's clean-tree check.
 -->
 

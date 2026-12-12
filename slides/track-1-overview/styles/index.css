@@ -708,6 +708,10 @@
 .slidev-layout .pf-card code { font-size: 0.78rem; }
 .pf-load { font-size: 0.8rem; color: var(--rust); font-weight: 600; margin-top: 0.4rem; }
 
+/* Where grill answers go */
+.grill-rules { display: flex; flex-direction: column; gap: 0.15rem; margin: 0.3rem 0 0.5rem; font-size: 0.85rem; }
+.grill-rules span { border-left: 3px solid var(--rust); padding-left: 0.5rem; }
+
 /* Spec Kit map */
 .sk-intro { font-size: 1rem; margin: 0.2rem 0 0.9rem; }
 .sk-map > div {

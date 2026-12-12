@@ -292,8 +292,13 @@ By 4pm Friday, the automated check reads these, and nothing else.
 
      It reads the code to check the spec's facts, never to plan the build: no questions about how to implement it.
    - never write or edit the spec itself: it asks, and you decide
-   - end with a short list of the changes your answers imply, and any question you couldn't answer
-5. **Grill your spec.** Install your pack again ([README, step 3](../README.md#step-3-install-it-while-you-work-on-it)), and in your island-hopper folder run `/grill-spec ../spec.md`. Answer honestly, and fix the spec from its list. If it missed something you know is a gap, asked questions the spec already answers, or started suggesting how to build it, fix the skill and run it again. GitHub's Spec Kit has a similar step, clarify, but it reads only the spec, not the code: that's the gap your skill fills.
+   - end with a short list of the changes your answers imply, sorted the way step 5 uses them: what goes into the spec, what you couldn't answer yet, and what's out of scope
+5. **Grill your spec.** Install your pack again ([README, step 3](../README.md#step-3-install-it-while-you-work-on-it)), and in your island-hopper folder run `/grill-spec ../spec.md`. Answer honestly, then fix the spec yourself, in your own words, from its list:
+   - **An answer you're sure of** goes into the spec, as a requirement, a criterion or an edge case.
+   - **A question you can't answer yet** becomes your `[NEEDS CLARIFICATION]` line: that's the one real question your spec needs.
+   - **A question that's out of scope** goes under **Out of scope**, so the pack doesn't guess.
+
+   If it missed something you know is a gap, asked questions the spec already answers, or started suggesting how to build it, fix the skill and run it again. GitHub's Spec Kit has a similar step, clarify, but it reads only the spec, not the code: that's the gap your skill fills.
 6. 📤 **Post it** as a new issue in your own fork, titled `Spec: <feature>`, from GitHub's **New issue** form, or with `gh` and the spec saved outside your island-hopper folder:
 
    ```sh
