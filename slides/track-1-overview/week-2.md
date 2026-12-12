@@ -610,11 +610,11 @@ The rule in the big line matters: a voiceover is another claim. If it says "the 
 
 <div class="label">Your pack, this week</div>
 
-At the end of a run, your pack drafts `reflection.md`: the result for each criterion, what went well and badly with evidence, each time you stepped in, the time, and one or two changes to make.
+At the end of a run, your pack writes a Reflection: the result for each criterion, what went well and badly with evidence, each time you stepped in, the time, and one or two changes to make.
 
 It shows you the draft and asks. Then it raises the issue:
 
-<div class="prompt-link">gh issue create --title "Reflection: &lt;pack&gt; v&lt;version&gt; on &lt;you&gt;/island-hopper#&lt;s&gt;" --body-file …/reflection.md</div>
+<div class="prompt-link">gh issue create --repo calum-tomeny-epam/apm-marketplace --title "Reflection: &lt;pack&gt; v&lt;version&gt; on &lt;you&gt;/island-hopper#&lt;s&gt;" --body "…"</div>
 
 </div>
 <div>
