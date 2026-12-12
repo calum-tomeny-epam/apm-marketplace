@@ -32,7 +32,7 @@ selectable: true
 
 <div class="agenda">
 
-<div v-click><span class="t">8 min</span><div><strong>Looking back</strong> What week 1 taught you, why it matters, and what Friday's check found</div></div>
+<div v-click><span class="t">6 min</span><div><strong>Looking back</strong> What week 1 taught you, why it matters, and what Friday's check found</div></div>
 
 <div v-click><span class="t">8 min</span><div><strong>Spec-driven development</strong> What it is, why it matters with agents, and where Spec Kit fits</div></div>
 
@@ -42,7 +42,7 @@ selectable: true
 
 <div v-click><span class="t">5 min</span><div><strong>The week ahead</strong> What you push, and Friday's checkpoint</div></div>
 
-<div v-click><span class="t">11 min</span><div><strong>Start, and questions</strong> Begin block A: your spec</div></div>
+<div v-click><span class="t">13 min</span><div><strong>Start, and questions</strong> Begin block A: your spec</div></div>
 
 </div>
 
@@ -91,30 +91,6 @@ Before the session, add two or three things Friday's check found most often, and
 ~3:00. One click per block, the same order as last week. Read the bold line, then say why it was worth an hour of their week: each one is a habit, not a fact about the basic pack.
 The right-hand column is the bridge: nothing in week 2 is new for its own sake. It's what week 1 showed was missing.
 On A, make it concrete. Everyone asked their run "List every decision you made that the issue didn't specify." The answers fall into three kinds: where it goes (where the button sits, whether the postcard opens in the panel or over the page), what it says (the status text when copying works or fails, what a screen reader hears for the emoji line), and what it tests (which criteria got a test, which only a screenshot, which neither). Swap in real answers from people's NOTES.md section A, without names, if you can. None of it was written down first: that's the problem this week starts with.
--->
-
----
-
-# Your turn: one minute
-
-<div class="big-line">Think of your own week 1 runs.</div>
-
-<div class="toolbox">
-
-<div class="tool-card" v-click><div class="tool-ic">💡</div><strong>What surprised you?</strong><span>Something the agent did, or didn't do, that you didn't expect.</span></div>
-
-<div class="tool-card" v-click><div class="tool-ic">🔧</div><strong>Which change mattered most?</strong><span>The one row in your change log you'd keep if you could keep only one.</span></div>
-
-<div class="tool-card" v-click><div class="tool-ic">🧭</div><strong>What will you do differently?</strong><span>On your own work, not just in this course.</span></div>
-
-</div>
-
-<div class="note" v-click>Your answers are already in your <code>NOTES.md</code>: sections A to E are week 1's evidence. Read them back before you start block A.</div>
-
-<!--
-~2:00. Give them a minute in silence, then ask two or three people for one answer each, ideally one per question. Don't let it become a status round.
-If the room is quiet, offer your own: the most common answer to "what surprised you" is usually that the agent's closing summary said everything was done, and it wasn't quite.
-Then: Friday's check findings, on the voyage map's notes, if you haven't already said them.
 -->
 
 ---
@@ -810,5 +786,5 @@ class: text-center closing
 <SeaScene class="sea-band" />
 
 <!--
-~11:00. Everyone starts block A now: open the starter issue, pick a feature, write the spec. Walk the room and look at criteria: can you see the test for each one? Take questions as they come.
+~13:00. Everyone starts block A now: open the starter issue, pick a feature, write the spec. Walk the room and look at criteria: can you see the test for each one? Take questions as they come.
 -->

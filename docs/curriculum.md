@@ -220,7 +220,7 @@ Token use and time vary between runs too: note both runs' numbers, so you know h
 - **Make it yours:** one change per run, checked in the session, with a version for each. Block B uses the same loop, and groups changes only when each one leaves its own trace.
 - **Run it twice:** one run proves little. Block E runs your spec twice before you trust it.
 
-Before block A, read back your week 1 `NOTES.md` and pick the one change you'd keep if you could keep only one. Monday's session starts with a few of these.
+Before block A, read back your week 1 `NOTES.md` and pick the one change you'd keep if you could keep only one.
 
 The week is about eight hours of work, plus Monday's session.
 
