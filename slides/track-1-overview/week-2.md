@@ -330,7 +330,7 @@ If asked: naming the proof isn't part of Spec Kit, whose template asks only for 
 
 </div>
 
-<div class="note" v-click>Write it for a stranger. Next week, someone who's never talked to you builds from it, and you check their proof against your criteria.</div>
+<div class="note" v-click>Write it for someone else on the course. Next week, another participant's pack builds from it, and they can only ask you on the issue. You check their proof against your criteria.</div>
 
 <!--
 ~2:30. Your spec says what and why, never how: no file names, no components, no "use a modal". Same parts as the starter issue, smaller; skip its non-functional requirements, key entity and assumptions. Open the starter issue next to this slide if you can.
@@ -411,7 +411,7 @@ It never writes the spec, or plans the build.
 
 <!--
 ~2:00. It's a second skill in the same pack, because it's a different job for a different person: the author, before anyone builds anything.
-The three rules decide where each answer goes, and you write it in your own words: if the skill writes the spec, next week's stranger is building from the skill's spec, not yours.
+The three rules decide where each answer goes, and you write it in your own words: if the skill writes the spec, next week's participant is building from the skill's spec, not yours.
 The likeliest snag: "unknown command". The pack has to be installed again after you add the skill.
 The example questions are made up, but they're the kind it should ask: a name that doesn't match the code, an evidence type too weak for the claim, a state the spec forgot.
 If it starts suggesting how to build the feature, it's doing the pack's job. Fix the skill.

@@ -307,7 +307,7 @@ By 4pm Friday, the automated check reads these, and nothing else.
    gh issue create --title "Spec: <feature>" --body-file ../spec.md
    ```
 
-Write your spec for a stranger. Next week it goes to someone else to deliver, and you'll answer their pack's question and audit what it delivers.
+Write your spec for someone else on the course, who can only ask you on the issue. Next week it goes to another participant to deliver, and you'll answer their pack's question and audit what it delivers.
 
 **Write in `NOTES.md`:** section 2A: your spec's link, the grill's best question and what it changed, and the criterion you found hardest to make provable, and how you rewrote it.
 
