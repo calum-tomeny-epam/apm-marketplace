@@ -214,7 +214,7 @@ gh issue create --repo calum-tomeny-epam/apm-marketplace \
   --body "<the text you approved>"
 ```
 
-A good reflection covers:
+A Reflection is the run's suggestion for how the pack could be improved, based on what happened. A good one covers:
 
 - the result for each acceptance criterion
 - what went well and what went wrong, with evidence

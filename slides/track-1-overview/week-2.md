@@ -610,9 +610,9 @@ The rule in the big line matters: a voiceover is another claim. If it says "the 
 
 <div class="label">Your pack, this week</div>
 
-At the end of a run, your pack writes a Reflection: the result for each criterion, what went well and badly with evidence, each time you stepped in, the time, and one or two changes to make.
+At the end of a run, your pack suggests how **the pack itself** could be better, from what happened in this run: where it guessed, where you stepped in, what failed or took too long, and one or two changes to make. With the run's facts: criteria results and the time.
 
-It shows you the draft and asks. Then it raises the issue:
+It shows you the text and asks. Then it raises the issue:
 
 <div class="prompt-link">gh issue create --repo calum-tomeny-epam/apm-marketplace --title "Reflection: &lt;pack&gt; v&lt;version&gt; on &lt;you&gt;/island-hopper#&lt;s&gt;" --body "…"</div>
 
