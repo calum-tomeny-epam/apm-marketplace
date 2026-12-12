@@ -249,8 +249,10 @@ In week 1, your pack's folder held `plan.md`, `tasks.md`, `report.md` and `verif
   verify.log          As in week 1
   screenshots/        Now required: one per visible criterion, at desktop size and 320 px wide (block C)
   video/              Now required: a walkthrough a person can follow, at both sizes (block C)
-  transcript.md       New: the session, saved with /export and read before you commit it (block E)
+  transcript.md       New: the audit trail, the session itself, saved with /export after the run (block E)
 ```
+
+Everything but the last line is evidence that the feature works. `transcript.md` is different: it's the **audit trail**, the one record of the run that neither the agent nor the pack wrote. It shows what was really run, where you stepped in, and whether the pack asked or guessed, so the report and ledger can be checked against it.
 
 **Slow the videos down.** The videos from week 1 run as fast as the browser can go: each caption is gone within a few frames, and clicks land faster than anyone can follow. A video nobody can follow proves nothing, so block C fixes island-hopper's recorder first. Every click is paced, and every caption stays up long enough to read. Watch your video before you cite it: if you can't follow it, neither can a reviewer.
 
@@ -333,7 +335,7 @@ Write your spec for a stranger. Next week it goes to someone else to deliver, an
           verify.log         Full output of the project's verify command
           screenshots/       Runtime evidence, as AGENTS.md describes
           video/
-          transcript.md      The saved agent session
+          transcript.md      The audit trail: the saved session
         ```
 
         It says which are missing. Until block C, `screenshots/` and `video/` will be, and `transcript.md` always is at this point, because you add it after the run (block E). Anything else missing is a failed run: the pack stops and says so. A `.gitignore` rule can silently drop a file, so it checks what git has, not what's on disk. *Its trace:* the list of what's missing, in the session.

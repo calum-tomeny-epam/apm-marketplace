@@ -453,7 +453,7 @@ If it starts suggesting how to build the feature, it's doing the pack's job. Fix
 <div class="pf-step"><span class="pf-n">🕒</span><div><strong><code>ledger.md</code></strong> What happened and when, written as it goes</div></div>
 <div class="pf-step"><span class="pf-n">✅</span><div><strong><code>verify.log</code></strong> The full output of the project's <code>verify</code></div></div>
 <div class="pf-step uses"><span class="pf-n">🎬</span><div><strong>Screenshots and video</strong> The feature in the running app, desktop and 320 px, paced so a person can follow</div><span class="pf-tag">now required</span></div>
-<div class="pf-step uses"><span class="pf-n">💬</span><div><strong><code>transcript.md</code></strong> The session, saved with <code>/export</code> and read before committing</div><span class="pf-tag">new this week</span></div>
+<div class="pf-step uses"><span class="pf-n">💬</span><div><strong><code>transcript.md</code></strong> The audit trail: the session itself, to check the report and ledger against</div><span class="pf-tag">new this week</span></div>
 
 </div>
 <div class="pf-side">
@@ -476,6 +476,7 @@ If it starts suggesting how to build the feature, it's doing the pack's job. Fix
 <!--
 ~2:00. All of this lives in .verification/issue-<n>/ on the delivery branch. The full list is the Required section of Improving your pack.
 A video doesn't replace a test. It shows one run, one path. It can't show what you can't see: "Postcard copied." on screen doesn't prove what's on the clipboard. A row with only a video says why no test can do the job.
+The transcript is the odd one out: it's not evidence that a criterion is met. It's the audit trail, the one record neither the agent nor the pack wrote, so it shows what was really run, where you stepped in, and whether the pack asked or guessed. Required once, for block E's first run.
 -->
 
 ---

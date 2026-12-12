@@ -13,7 +13,7 @@ Only files committed on the delivery branch count.
 | `ledger.md` | 8 | Timestamped rows for each stage. 4 if it exists but is clearly written after the fact, or skips stages. |
 | `verify.log` | 8 | The full output of the final run of the adapter's `verify` command, ending in a pass |
 | Runtime evidence | 7 | What `AGENTS.md` describes as runtime evidence, showing the feature really working. For island-hopper: screenshots (`screenshots/`) and a video (`video/`) of the feature in the app, at desktop size and 320 px wide. 4 if there are screenshots but no video, or only one screen size |
-| `transcript.md` | 7 | The saved agent session for this run |
+| `transcript.md` | 7 | The audit trail: the saved agent session for this run |
 
 ## B. Reflection (10)
 
