@@ -124,20 +124,24 @@ None of this is new: requirements before design is decades old. What's new is wh
 
 # A short history of specs
 
-<div class="timeline">
-<div class="ev" v-click><span class="yr">1970</span><strong>Requirements first</strong><span>Royce's paper, later read as "waterfall": a document signed off before design</span></div>
-<div class="ev" v-click><span class="yr">1997</span><strong>MUST and SHOULD</strong><span>RFC 2119 fixes what the words mean, so two readers agree</span></div>
-<div class="ev" v-click><span class="yr">2001</span><strong>User stories</strong><span>Agile swaps the big document for small stories and a conversation</span></div>
-<div class="ev" v-click><span class="yr">2002</span><strong>Tests first</strong><span>Test-driven development: the test is the spec of one behaviour</span></div>
-<div class="ev" v-click><span class="yr">2006</span><strong>Given / When / Then</strong><span>Behaviour-driven development: examples a person and a tool can both read</span></div>
-<div class="ev now" v-click><span class="yr">2025</span><strong>Specs for agents</strong><span>GitHub's Spec Kit and others: the spec drives the agent, not just the team</span></div>
+<div class="spec-history">
+<div class="ev" v-click><span class="yr">1970</span><strong>Write it down first</strong><span>Royce describes requirements before design, and warns that one pass is risky</span><em>The issue exists before the code</em></div>
+<div class="ev" v-click><span class="yr">1998</span><strong>Numbered and verifiable</strong><span>IEEE 830: each requirement unambiguous, and verifiable</span><em>FR-1 to FR-5</em></div>
+<div class="ev" v-click><span class="yr">2001</span><strong>Who, what and why</strong><span>The user story: "As a…, I want…, so that…", and a conversation instead of a tome</span><em>"As an explorer, I want…"</em></div>
+<div class="ev" v-click><span class="yr">2002</span><strong>The test is the spec</strong><span>Test-driven development: one behaviour, one test, written before the code</span><em>A test for every criterion</em></div>
+<div class="ev" v-click><span class="yr">2006</span><strong>Given / When / Then</strong><span>Behaviour-driven development: examples a person and a tool can both read</span><em>Acceptance criteria 1 to 7</em></div>
+<div class="ev now" v-click><span class="yr">2025</span><strong>Specs for agents</strong><span>Spec Kit and others: the spec drives the agent, which must ask, not guess</span><em>[NEEDS CLARIFICATION]</em></div>
 </div>
 
-<div class="big-line mt-8" v-click>Each step made the spec easier to check. Agents raise the stakes: they act on every word.</div>
+<div class="big-line mt-8" v-click>Every part of your starter issue has a date. What's new is the reader: an agent acts on every word, at once.</div>
 
 <!--
-~1:30. Not a history lesson, just enough to show that nothing in your starter issue was invented last year. Every part of it has a date: the MUST, the user story, the Given / When / Then.
-What changed in 2025 is the reader. A team would argue about a vague spec in a meeting. An agent builds it, fast, the way it guessed.
+~1:30. Not a history lesson. Each click is a part of the starter issue: point at the rust line under each one, and have the issue open if you can.
+1970: Royce's paper is remembered as "waterfall", but he warned that doing it in one pass invites failure. What lasted is writing the requirements down before building.
+1998: IEEE 830 listed what a good requirement is: unambiguous, verifiable and more. Numbered FRs are that idea.
+2001: the "As a…, I want…, so that…" template comes from a team at Connextra, building on Extreme Programming's stories.
+2002 and 2006: Kent Beck's TDD book, then Dan North's behaviour-driven development, which gave us Given / When / Then.
+2025: GitHub's Spec Kit, with the NEEDS CLARIFICATION marker. A team would argue about a vague spec in a meeting. An agent builds it, fast, the way it guessed.
 -->
 
 ---
