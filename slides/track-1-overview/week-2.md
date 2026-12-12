@@ -603,7 +603,7 @@ The rule in the big line matters: a voiceover is another claim. If it says "the 
 
 ---
 
-# Reflection: the run reports on itself
+# Reflection: the run suggests a better pack
 
 <div class="reflect grid grid-cols-2 gap-10">
 <div>
