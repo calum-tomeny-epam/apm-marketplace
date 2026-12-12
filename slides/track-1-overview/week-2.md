@@ -417,6 +417,7 @@ If it starts suggesting how to build the feature, it's doing the pack's job. Fix
 <div class="pf-step"><span class="pf-n">🕒</span><div><strong><code>ledger.md</code></strong> What happened and when, written as it goes</div></div>
 <div class="pf-step"><span class="pf-n">✅</span><div><strong><code>verify.log</code></strong> The full output of the project's <code>verify</code></div></div>
 <div class="pf-step uses"><span class="pf-n">🎬</span><div><strong>Screenshots and video</strong> The feature in the running app, desktop and 320 px, paced so a person can follow</div><span class="pf-tag">now required</span></div>
+<div class="pf-step uses"><span class="pf-n">🪞</span><div><strong><code>reflection.md</code></strong> The draft Reflection, shown to you before it's posted as an issue</div><span class="pf-tag">new this week</span></div>
 <div class="pf-step uses"><span class="pf-n">💬</span><div><strong><code>transcript.md</code></strong> The session, saved with <code>/export</code> and read before committing</div><span class="pf-tag">new this week</span></div>
 
 </div>
