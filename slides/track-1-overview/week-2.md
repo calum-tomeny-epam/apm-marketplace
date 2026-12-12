@@ -32,17 +32,17 @@ selectable: true
 
 <div class="agenda">
 
-<div v-click><span class="t">3 min</span><div><strong>Where we are</strong> Week 1 done, and what Friday's check found</div></div>
+<div v-click><span class="t">8 min</span><div><strong>Looking back</strong> What week 1 taught you, why it matters, and what Friday's check found</div></div>
 
-<div v-click><span class="t">12 min</span><div><strong>Spec-driven development</strong> What it is, why it matters with agents, and where Spec Kit fits</div></div>
+<div v-click><span class="t">8 min</span><div><strong>Spec-driven development</strong> What it is, why it matters with agents, and where Spec Kit fits</div></div>
 
 <div v-click><span class="t">8 min</span><div><strong>Your spec</strong> Write the issue your pack delivers this week, and that someone else gets next week</div></div>
 
-<div v-click><span class="t">20 min</span><div><strong>Proving it</strong> Claims and evidence, then three demos: commit order, the ledger, runtime evidence</div></div>
+<div v-click><span class="t">20 min</span><div><strong>Proving it</strong> Claims and evidence, three demos, and a Reflection at the end of each run</div></div>
 
 <div v-click><span class="t">5 min</span><div><strong>The week ahead</strong> What you push, and Friday's checkpoint</div></div>
 
-<div v-click><span class="t">12 min</span><div><strong>Start, and questions</strong> Begin block A: your spec</div></div>
+<div v-click><span class="t">11 min</span><div><strong>Start, and questions</strong> Begin block A: your spec</div></div>
 
 </div>
 
@@ -67,43 +67,54 @@ Before the session, add two or three things Friday's check found most often, and
 
 ---
 
-# What week 1 showed you
+# What week 1 taught you
 
-<div class="big-line">You asked the agent: <em>"List every decision you made that the issue didn't specify."</em></div>
+<div class="lookback">
 
-<div class="grid grid-cols-3 gap-5">
+<div><span class="lb-head">Block</span><span class="lb-head">What you learnt, and why it matters</span><span class="lb-head">Where it goes this week</span></div>
 
-<div class="mcp-col" v-click>
+<div v-click><span class="lb-block">A. Observe</span><span><strong>An agent decides things nobody asked for.</strong> You only found them by asking, after the run. You can't improve what you haven't watched.</span><span class="lb-next">You write those decisions down first: that's a spec.</span></div>
 
-### Where it goes
+<div v-click><span class="lb-block">B. Audit</span><span><strong>A <code>Met</code> is a claim, not proof.</strong> The agent wrote the test and the code from the same reading, so a passing test can still miss the criterion.</span><span class="lb-next">Every <code>Met</code> points to evidence anyone can check.</span></div>
 
-Where the button sits in My Trip, and whether the postcard opens in the panel or over the page.
+<div v-click><span class="lb-block">C. Control run</span><span><strong>A pack has to earn its cost.</strong> You measured what it adds over a plain prompt, in tokens and time, instead of assuming.</span><span class="lb-next">Each piece of evidence you add has a cost too: note it.</span></div>
 
-</div>
+<div v-click><span class="lb-block">D. Make it yours</span><span><strong>One change per run, checked in the session.</strong> A version per change, so you know which wording did what.</span><span class="lb-next">Block B uses the same loop, grouping changes only when each leaves its own trace.</span></div>
 
-<div class="mcp-col" v-click>
-
-### What it says
-
-The status text when copying works, and when it doesn't. What a screen reader hears for the emoji line.
+<div v-click><span class="lb-block">E. Run it twice</span><span><strong>One run proves little.</strong> The same pack made different plans, so a difference has to be bigger than the noise.</span><span class="lb-next">Block E runs your spec twice before you trust it.</span></div>
 
 </div>
 
-<div class="mcp-col" v-click>
-
-### What it tests
-
-Which criteria got a test, which got only a screenshot, and which got neither.
-
-</div>
-
-</div>
-
-<div class="note" v-click>Every run decided things nobody asked for, and none of it was written down first. That's the problem this week starts with.</div>
+<div class="note" v-click>You can now watch an agent, doubt it, measure it and change it. This week you tell it what done means, and make it prove it got there.</div>
 
 <!--
-~2:00. If you can, swap in real answers from people's week 1 notes (section A, "What did it decide without asking?"), without names. Ask the room: whose run decided something you'd have decided differently?
-The point: some guesses were fine, some weren't, and you only found out afterwards, by reading the diff.
+~3:00. One click per block, the same order as last week. Read the bold line, then say why it was worth an hour of their week: each one is a habit, not a fact about the basic pack.
+The right-hand column is the bridge: nothing in week 2 is new for its own sake. It's what week 1 showed was missing.
+On A, make it concrete. Everyone asked their run "List every decision you made that the issue didn't specify." The answers fall into three kinds: where it goes (where the button sits, whether the postcard opens in the panel or over the page), what it says (the status text when copying works or fails, what a screen reader hears for the emoji line), and what it tests (which criteria got a test, which only a screenshot, which neither). Swap in real answers from people's NOTES.md section A, without names, if you can. None of it was written down first: that's the problem this week starts with.
+-->
+
+---
+
+# Your turn: one minute
+
+<div class="big-line">Think of your own week 1 runs.</div>
+
+<div class="toolbox">
+
+<div class="tool-card" v-click><div class="tool-ic">💡</div><strong>What surprised you?</strong><span>Something the agent did, or didn't do, that you didn't expect.</span></div>
+
+<div class="tool-card" v-click><div class="tool-ic">🔧</div><strong>Which change mattered most?</strong><span>The one row in your change log you'd keep if you could keep only one.</span></div>
+
+<div class="tool-card" v-click><div class="tool-ic">🧭</div><strong>What will you do differently?</strong><span>On your own work, not just in this course.</span></div>
+
+</div>
+
+<div class="note" v-click>Your answers are already in your <code>NOTES.md</code>: sections A to E are week 1's evidence. Read them back before you start block A.</div>
+
+<!--
+~2:00. Give them a minute in silence, then ask two or three people for one answer each, ideally one per question. Don't let it become a status round.
+If the room is quiet, offer your own: the most common answer to "what surprised you" is usually that the agent's closing summary said everything was done, and it wasn't quite.
+Then: Friday's check findings, on the voyage map's notes, if you haven't already said them.
 -->
 
 ---
@@ -131,6 +142,26 @@ The point: some guesses were fine, some weren't, and you only found out afterwar
 <!--
 ~2:30. You write down what to build and why before anyone writes code. The plan, the tasks and the tests all come from the spec, and the result is checked against it. When the spec changes, everything after it changes too.
 None of this is new: requirements before design is decades old. What's new is who reads the spec. An agent will build exactly what it thinks the spec says, very fast.
+-->
+
+---
+
+# A short history of specs
+
+<div class="timeline">
+<div class="ev" v-click><span class="yr">1970</span><strong>Requirements first</strong><span>Royce's paper, later read as "waterfall": a document signed off before design</span></div>
+<div class="ev" v-click><span class="yr">1997</span><strong>MUST and SHOULD</strong><span>RFC 2119 fixes what the words mean, so two readers agree</span></div>
+<div class="ev" v-click><span class="yr">2001</span><strong>User stories</strong><span>Agile swaps the big document for small stories and a conversation</span></div>
+<div class="ev" v-click><span class="yr">2002</span><strong>Tests first</strong><span>Test-driven development: the test is the spec of one behaviour</span></div>
+<div class="ev" v-click><span class="yr">2006</span><strong>Given / When / Then</strong><span>Behaviour-driven development: examples a person and a tool can both read</span></div>
+<div class="ev now" v-click><span class="yr">2025</span><strong>Specs for agents</strong><span>GitHub's Spec Kit and others: the spec drives the agent, not just the team</span></div>
+</div>
+
+<div class="big-line mt-8" v-click>Each step made the spec easier to check. Agents raise the stakes: they act on every word.</div>
+
+<!--
+~1:30. Not a history lesson, just enough to show that nothing in your starter issue was invented last year. Every part of it has a date: the MUST, the user story, the Given / When / Then.
+What changed in 2025 is the reader. A team would argue about a vague spec in a meeting. An agent builds it, fast, the way it guessed.
 -->
 
 ---
@@ -175,7 +206,7 @@ The starter issue follows its spec template, and links it. `[NEEDS CLARIFICATION
 
 <div class="label">Is it the standard?</div>
 
-No. It packages older ideas: user stories (agile), *Given / When / Then* (behaviour-driven development), "MUST" (RFC 2119). Learn the shape, and it carries over to the next tool.
+No. It packages the ideas on the last slide: user stories, *Given / When / Then*, "MUST". Learn the shape, and it carries over to the next tool.
 
 <div class="label">Why we don't install it</div>
 
@@ -185,7 +216,7 @@ Its commands take an issue to working code, leaving documents behind. That's a d
 </div>
 
 <!--
-~3:00. Spec Kit installs a CLI called specify, and slash commands into your agent. The constitution is the project's standing principles, written once; one of its default principles is test-first. Each feature gets its own folder with spec.md, plan.md and tasks.md. There are optional steps too, such as clarify and a consistency check.
+~2:00. Spec Kit installs a CLI called specify, and slash commands into your agent. The constitution is the project's standing principles, written once; one of its default principles is test-first. Each feature gets its own folder with spec.md, plan.md and tasks.md. There are optional steps too, such as clarify and a consistency check.
 Notice the shape: it's a delivery pack. That's the point of showing it. It's one team's answer to the question you're answering this month.
 Check the current command names against github.com/github/spec-kit before presenting: they change often.
 -->
@@ -222,7 +253,7 @@ It says **what** and **why**, never **how**. Your spec has the same parts, small
 </div>
 
 <!--
-~2:00. Open your starter issue next to this slide if you can. Every part on the right is in it. The issue also has non-functional requirements, a key entity and assumptions; your spec can skip those.
+~1:30. Open your starter issue next to this slide if you can. Every part on the right is in it. The issue also has non-functional requirements, a key entity and assumptions; your spec can skip those.
 If you can't see how someone would prove a criterion, rewrite it until you can.
 -->
 
@@ -261,7 +292,7 @@ If you can't see how someone would prove a criterion, rewrite it until you can.
 <div class="note" v-click>In your spec, write the evidence type next to each criterion. If you can't name one, the criterion isn't finished.</div>
 
 <!--
-~2:00. This is the bridge between the two halves of the session. A criterion is a claim waiting for proof. The evidence types come from AGENTS.md: test, runtime and static.
+~1:30. This is the bridge between the two halves of the session. A criterion is a claim waiting for proof. The evidence types come from AGENTS.md: test, runtime and static.
 -->
 
 ---
@@ -283,7 +314,7 @@ If you can't see how someone would prove a criterion, rewrite it until you can.
 <div class="note" v-click>Write it for a stranger. Next week, someone who's never talked to you builds from it, and you check their proof against your criteria.</div>
 
 <!--
-~2:30. This week you're the author and the deliverer, so you'll see your own spec's gaps from both sides: your pack's questions show you where it's unclear. Fix those by Friday.
+~2:00. This week you're the author and the deliverer, so you'll see your own spec's gaps from both sides: your pack's questions show you where it's unclear. Fix those by Friday.
 Size matters: smaller than the postcard. A spec that's too big hurts you this week and someone else next week.
 Next week's swap is a chain, not pairs: nobody delivers the spec of the person delivering theirs.
 -->
@@ -325,8 +356,46 @@ As a new issue in your own fork:
 </div>
 
 <!--
-~2:00. These come from real misses in real delivery work: each one is something a spec left out, and an agent then guessed.
+~1:30. These come from real misses in real delivery work: each one is something a spec left out, and an agent then guessed.
 Save the spec outside the island-hopper folder, or paste it into GitHub's New issue form: an untracked file in the folder would stop the pack's clean-tree check.
+-->
+
+---
+
+# <code>/grill-spec</code>: a skill that questions you
+
+<div class="grid grid-cols-[1fr_1.15fr] gap-8">
+<div>
+
+<div class="label">What it does</div>
+
+Reads `AGENTS.md` and the code your spec touches, then asks you **one question at a time**, hardest first, and waits for each answer.
+
+<div class="label">What it asks about</div>
+
+The gaps on the last slide, how each criterion would be proven, and anything in the spec that doesn't match the code.
+
+<div class="label">What it never does</div>
+
+Write the spec, or plan the build. It asks, and you decide. It ends with a list of the changes your answers imply.
+
+</div>
+<div class="chat">
+
+<div class="q" v-click><span class="who">grill-spec · for example</span>The spec says <strong>Clear filters</strong>. There's no control by that name on the page. Is it new, or do you mean <strong>Reset trip</strong>?</div>
+<div class="a" v-click><span class="who">you</span>New. It only clears the filter.</div>
+<div class="q" v-click><span class="who">grill-spec</span>Criterion 3 is marked <code>static</code>. A type check can't show a person the list changed. Which test would fail if it didn't?</div>
+<div class="q" v-click><span class="who">grill-spec</span>What does the person see when no destination matches the filter? The spec doesn't say.</div>
+
+</div>
+</div>
+
+<div class="note" v-click>Spec Kit has a similar step, <em>clarify</em>, but it reads only the spec. Checking it against the code is what your skill adds.</div>
+
+<!--
+~1:30. It's a second skill in the same pack, because it's a different job for a different person: the author, before anyone builds anything.
+The example questions are made up, but they're the kind it should ask: a name that doesn't match the code, an evidence type too weak for the claim, a state the spec forgot.
+If it starts suggesting how to build the feature, it's doing the pack's job. Fix the skill.
 -->
 
 ---
@@ -346,7 +415,7 @@ Save the spec outside the island-hopper folder, or paste it into GitHub's New is
 <div class="note" v-click>The goal for your pack: every <code>Met</code> points to evidence on the branch, so nobody has to take the agent's word for it.</div>
 
 <!--
-~2:00. Someone else means the grader, a reviewer, your spec's author on Friday, or you in a month. They can only use what's committed on the branch.
+~1:30. Someone else means the grader, a reviewer, your spec's author on Friday, or you in a month. They can only use what's committed on the branch.
 -->
 
 ---
@@ -359,7 +428,7 @@ Save the spec outside the island-hopper folder, or paste it into GitHub's New is
 <div class="pf-step"><span class="pf-n">📄</span><div><strong><code>report.md</code></strong> Run details, then one row per criterion: result, evidence type, evidence</div></div>
 <div class="pf-step"><span class="pf-n">🕒</span><div><strong><code>ledger.md</code></strong> What happened and when, written as it goes</div></div>
 <div class="pf-step"><span class="pf-n">✅</span><div><strong><code>verify.log</code></strong> The full output of the project's <code>verify</code></div></div>
-<div class="pf-step uses"><span class="pf-n">🎬</span><div><strong>Screenshots and video</strong> The feature in the running app, desktop and 320 px</div><span class="pf-tag">new this week</span></div>
+<div class="pf-step uses"><span class="pf-n">🎬</span><div><strong>Screenshots and video</strong> The feature in the running app, desktop and 320 px, paced so a person can follow</div><span class="pf-tag">now required</span></div>
 <div class="pf-step uses"><span class="pf-n">💬</span><div><strong><code>transcript.md</code></strong> The session, saved with <code>/export</code> and read before committing</div><span class="pf-tag">new this week</span></div>
 
 </div>
@@ -412,7 +481,7 @@ A video doesn't replace a test. It shows one run, one path. It can't show what y
 </div>
 
 <!--
-~4:00. Give the room a minute to call out faults before clicking. There are five; reveal them one at a time.
+~3:00. Give the room a minute to call out faults before clicking. There are five; reveal them one at a time.
 The last one is the commit order: the report names a1b2 as the implementation commit, but b2c3 changes the app after it, so the evidence no longer describes the code that's on the branch.
 -->
 
@@ -430,7 +499,7 @@ The last one is the commit order: the report names a1b2 as the implementation co
 </div>
 <div>
 
-<div class="sc"><span class="sc-n">3</span><div><span class="sc-where">The pack · last</span><code>git add .verification/issue-1</code><code>git commit -m "Add evidence for #1"</code><code>git show --stat</code><span class="sc-say">Check every file really went in</span></div></div>
+<div class="sc"><span class="sc-n">3</span><div><span class="sc-where">The pack · last</span><code>git add .verification/issue-1</code><code>git commit -m "Add evidence for #1"</code><code>git ls-tree -r --name-only HEAD .verification/issue-1/</code><span class="sc-say">Check every required file is in git, not just on disk</span></div></div>
 
 <div class="sc"><span class="sc-n">4</span><div><span class="sc-where">You, or the grader</span><code>git diff --stat &lt;sha&gt;..HEAD</code><span class="sc-say">Only .verification/ may appear</span></div></div>
 
@@ -438,8 +507,8 @@ The last one is the commit order: the report names a1b2 as the implementation co
 </div>
 
 <!--
-~4:00. Show it on a prepared branch. Why two commits: a file can't contain the SHA of the commit it's in, so the report names the commit before it. After that, only evidence may change: the grader checks it, and it's how anyone knows the evidence describes this code.
-git show --stat catches a .gitignore rule silently dropping a file. island-hopper makes an exception for .verification/, but other projects won't.
+~3:00. Show it on a prepared branch. Why two commits: a file can't contain the SHA of the commit it's in, so the report names the commit before it. After that, only evidence may change: the grader checks it, and it's how anyone knows the evidence describes this code.
+git ls-tree lists everything committed in the folder, not just what the last commit changed, so it catches a missing file and a .gitignore rule silently dropping one. island-hopper makes an exception for .verification/, but other projects won't.
 -->
 
 ---
@@ -451,18 +520,18 @@ git show --stat catches a .gitignore rule silently dropping a file. island-hoppe
 | Time (UTC) | Step | Action | Result |
 | --- | --- | --- | --- |
 | 14:02 | Check the start | `npm run verify` | Passed, 38 tests |
-| 14:05 | Ask | Asked about the emoji line in an issue comment | Waiting for an answer: run ended |
+| 14:05 | Ask | Asked about the emoji line | Waiting for an answer on the issue: run ended |
 | 16:40 | Resume | Read the answer in the issue comments | Skip it as decoration, from the author |
 | 16:52 | Tests first | Added `tests/component/Postcard.test.tsx` | 5 failing: there's no postcard yet |
 
 <div class="grid grid-cols-3 gap-5 mt-4">
 <div class="tool-card" v-click><strong>As it goes</strong><span>A row when each stage ends, not a summary written at the end.</span></div>
-<div class="tool-card" v-click><strong>Failing for the right reason</strong><span>The feature is missing, not a typo or a broken import.</span></div>
+<div class="tool-card" v-click><strong>If it writes tests first</strong><span>They fail because the feature is missing, not a typo. That earns 🧪 Test First.</span></div>
 <div class="tool-card" v-click><strong>Its memory</strong><span>A new session reads the ledger and carries on from the last finished step.</span></div>
 </div>
 
 <!--
-~4:00. The ledger is evidence, and it's also the pack's memory. You'll need that next week: another spec's author may answer a day later, when the session is long gone. Block D teaches the pack to write "waiting" and stop, and to pick up from the ledger when you run it again. You practise it on your own spec, answering as the author.
+~3:00. The ledger is evidence, and it's also the pack's memory. You'll need that next week: another spec's author may answer a day later, when the session is long gone. Block D teaches the pack to write "waiting" and stop, and to pick up from the ledger when you run it again. You practise it on your own spec, answering as the author.
 Never delete a row. A run that didn't count stays, marked with why.
 -->
 
@@ -487,7 +556,7 @@ class: demo
 
 </div>
 <div class="compare">
-<div v-click>Play the video. Did you read the caption? <strong>It's there for a few frames.</strong></div>
+<div v-click>Play a week 1 video. Did you read the caption? <strong>It's there for a few frames.</strong></div>
 <div v-click>Your first job in block C: <strong>fix the recorder</strong>, not the walkthrough, so every video can be followed</div>
 <div v-click>Paced clicks, captions held long enough to read, each moment held on screen</div>
 <div v-click>Then <strong>watch your own video.</strong> A caption is a claim. The frame under it is the evidence</div>
@@ -495,10 +564,34 @@ class: demo
 </div>
 
 <!--
-~4:00. Play the unpaced issue-1 video first: about three seconds, captions flash past. Ask whether anyone read one. The screenshots have the captions; the video doesn't, because nothing holds them.
+~3:00. Play the unpaced issue-1 video first: about three seconds, captions flash past. Ask whether anyone read one. The screenshots have the captions; the video doesn't, because nothing holds them.
 Don't show the fix. Say what good looks like: every click visible, every caption readable, each proven moment held. It goes in island-hopper's evidence config and fixtures, so it's committed to each fork's main and every walkthrough benefits. Tests stay fast: only npm run evidence uses those files.
 If time allows, play a paced video for comparison (keep one ready on a spare branch), but don't open its diff.
 The walkthrough is part of the change, so it goes in the implementation commit; the recordings are evidence and go in the evidence commit.
+-->
+
+---
+
+# Videos a person can follow
+
+<div class="toolbox">
+
+<div class="tool-card" v-click><div class="tool-ic">⏩</div><strong>Week 1: too fast</strong><span>About three seconds, start to end. Captions gone in a few frames, clicks faster than anyone can see. It proves nothing to someone who can't follow it.</span></div>
+
+<div class="tool-card" v-click><div class="tool-ic">⏱️</div><strong>Week 2: slowed down</strong><span>Fix the recorder once, on <code>main</code>: paced clicks, captions held long enough to read, each proven moment held on screen. Tests stay fast.</span></div>
+
+<div class="tool-card" v-click><div class="tool-ic">🎙️</div><strong>Extra points: a voiceover</strong><span>Narrate the feature, criterion by criterion, in step with the screen. Turn each caption into speech and add it with <code>ffmpeg</code>, or record it yourself.</span></div>
+
+</div>
+
+<div class="big-line mt-6" v-click>The voiceover says what the video shows, never more.</div>
+
+<div class="note" v-click>A voiceover earns the 🎙️ Narrated badge. Watch, and listen to, your own video before you cite it: if you can't follow it, neither can a reviewer.</div>
+
+<!--
+~1:00. The first card is what everyone saw last week, so they already know the problem. The second is block C's first job.
+The third is optional. The recorder makes silent videos, so the pack adds the sound: a text-to-speech tool reads each caption, and ffmpeg puts the audio on the video. Some people will want to record their own voice: that counts too.
+The rule in the big line matters: a voiceover is another claim. If it says "the postcard updates" over a frame where it hasn't yet, that's a false Met in audio form.
 -->
 
 ---
@@ -522,13 +615,51 @@ The walkthrough is part of the change, so it goes in the implementation commit; 
 
 ---
 
+# Reflection: the run reports on itself
+
+<div class="reflect grid grid-cols-2 gap-10">
+<div>
+
+<div class="label">Your pack, this week</div>
+
+At the end of a run, your pack drafts `reflection.md`: the result for each criterion, what went well and badly with evidence, each time you stepped in, the time, and one or two changes to make.
+
+It shows you the draft and asks. Then it raises the issue:
+
+<div class="prompt-link">gh issue create --title "Reflection: &lt;pack&gt; v&lt;version&gt; on &lt;you&gt;/island-hopper#&lt;s&gt;" --body-file …/reflection.md</div>
+
+</div>
+<div>
+
+<div class="label">Where it can go: a QE pack in real use</div>
+
+<div class="stages">
+<div class="stage now" v-click><span class="sn">1</span><div><strong>Hooks record facts</strong> as it works: tools, failures, waits. Never the prompt text.</div></div>
+<div class="stage now" v-click><span class="sn">2</span><div><strong>A retrospective skill</strong> reads those facts and the run's files, not its memory</div></div>
+<div class="stage now" v-click><span class="sn">3</span><div><strong>It asks you four questions</strong>, from "how well did it work, 1 to 5" to "one thing you'd change"</div></div>
+<div class="stage now" v-click><span class="sn">4</span><div><strong>A script checks the text</strong> for secrets, names and paths, then posts one issue per finding to the pack's repository</div></div>
+</div>
+
+</div>
+</div>
+
+<div class="note" v-click>The pack's maintainers get a backlog written by its runs. A finding seen again becomes a comment on the same issue, not a new one.</div>
+
+<!--
+~2:00. The left is what you build this week: it's block B's last step and block F's Reflection. The pack drafts, you approve, it posts.
+The right is a quality-engineering pack used on real delivery work, built with the same tools. It does the same thing with no memory involved: hooks collect facts during the run, so the retrospective is built from files, not from what the agent remembers or would like to say. Posting is the only thing that leaves the machine, so one script does it, after a leak check on the exact text.
+Ask: why not let the agent just write the reflection from memory? Because its closing summary is a claim, and you've spent two weeks learning not to trust those.
+-->
+
+---
+
 # Your week: about eight hours of work
 
 <div class="agenda week-blocks">
 
 <div v-click><span class="t">1½ h</span><div><strong>A · Write your spec</strong> Grill it with your own <code>/grill-spec</code> skill, then post it</div><span class="push-tag">📤 spec issue</span></div>
 
-<div v-click><span class="t">2¼ h</span><div><strong>B · Close the gap</strong> Run details, live ledger, commit order, evidence check, then tidy</div><span class="push-tag">📤 <code>main</code></span></div>
+<div v-click><span class="t">2¼ h</span><div><strong>B · Close the gap</strong> A live ledger, then the end of the run in one go, then tidy</div><span class="push-tag">📤 <code>main</code></span></div>
 
 <div v-click><span class="t">1¾ h</span><div><strong>C · Show it working</strong> Fix the evidence videos, then record your feature</div><span class="push-tag">📤 island-hopper <code>main</code></span></div>
 
@@ -579,7 +710,7 @@ Your spec fixed and ready to swap. The check, then your baseline grade.
 <div class="note" v-click>Next Monday: the draw, and your spec goes to someone else.</div>
 
 <!--
-~1:00. Same rhythm as week 1. Friday's check also looks at the specs: one that's too big or can't be proven is easier to fix before it's swapped.
+~0:30. Same rhythm as week 1. Friday's check also looks at the specs: one that's too big or can't be proven is easier to fix before it's swapped.
 -->
 
 ---
@@ -611,7 +742,7 @@ Your spec fixed and ready to swap. The check, then your baseline grade.
 <div class="item">☐ Every criterion has a result, a type and evidence</div>
 <div class="item">☐ No <code>Met</code> without evidence</div>
 <div class="item">☐ Only <code>.verification/</code> changed after the implementation commit</div>
-<div class="item">☐ All six items committed in <code>.verification/issue-&lt;s&gt;/</code></div>
+<div class="item">☐ Every item committed in <code>.verification/issue-&lt;s&gt;/</code>, with <code>reflection.md</code> and <code>transcript.md</code></div>
 <div class="item">☐ Your fork's <code>main</code> records videos you can follow</div>
 <div class="item">☐ Two runs' tokens, time and interventions: your week 3 baseline</div>
 </div>
@@ -642,7 +773,7 @@ Your spec fixed and ready to swap. The check, then your baseline grade.
 
 <div class="tool-card"><div class="tool-ic">🚫</div><strong>Don't install Spec Kit</strong><span>Learn its shape. Its commands would compete with your own pack.</span></div>
 
-<div class="tool-card"><div class="tool-ic">1️⃣</div><strong>One change per run</strong><span>Same loop as week 1, and a change-log row for each.</span></div>
+<div class="tool-card"><div class="tool-ic">1️⃣</div><strong>One trace per change</strong><span>Group changes only if you can check each one by itself. A change-log row for each.</span></div>
 
 <div class="tool-card"><div class="tool-ic">🔍</div><strong>Read your transcript</strong><span>Before you commit it. Your fork is public.</span></div>
 
@@ -653,7 +784,7 @@ Your spec fixed and ready to swap. The check, then your baseline grade.
 </div>
 
 <!--
-~1:00. The two most likely snags: a spec that's too big, and a transcript committed without reading it.
+~0:30. The two most likely snags: a spec that's too big, and a transcript committed without reading it.
 -->
 
 ---
@@ -679,5 +810,5 @@ class: text-center closing
 <SeaScene class="sea-band" />
 
 <!--
-~12:00. Everyone starts block A now: open the starter issue, pick a feature, write the spec. Walk the room and look at criteria: can you see the test for each one? Take questions as they come.
+~11:00. Everyone starts block A now: open the starter issue, pick a feature, write the spec. Walk the room and look at criteria: can you see the test for each one? Take questions as they come.
 -->

@@ -707,3 +707,70 @@
 .pf-row strong { color: var(--navy); margin-right: 0.25rem; }
 .slidev-layout .pf-card code { font-size: 0.78rem; }
 .pf-load { font-size: 0.8rem; color: var(--rust); font-weight: 600; margin-top: 0.4rem; }
+
+/* Week 1, looking back */
+.lookback > div {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr 1fr;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.3rem 0;
+  border-bottom: 1px dashed #cfdde6;
+  font-size: 0.84rem;
+  line-height: 1.35;
+}
+.lookback .lb-block { font-weight: 800; color: var(--rust); }
+.lookback .lb-head { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--sea); }
+.lookback .lb-next { color: var(--muted); }
+.lookback + .note { margin-top: 0.6rem; }
+
+/* Evals */
+.break-table { margin-top: 1rem; }
+.break-table td:first-child { font-weight: 700; color: var(--navy); white-space: nowrap; }
+.dash { display: grid; grid-template-columns: 1fr 1.35fr; gap: 1rem; }
+.dash-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; align-content: start; }
+.stat {
+  background: #ffffff;
+  border: 1px solid #d6e4ec;
+  border-radius: 10px;
+  padding: 0.45rem 0.7rem;
+}
+.stat .k { font-size: 0.62rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.stat .v { font-size: 1.45rem; font-weight: 800; color: var(--navy); line-height: 1.2; }
+.stat .d { font-size: 0.7rem; color: var(--muted); }
+.dash-panel { background: #ffffff; border: 1px solid #d6e4ec; border-radius: 10px; padding: 0.45rem 0.7rem; }
+.dash-panel .k { font-size: 0.62rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.dash-panel svg { width: 100%; height: auto; display: block; }
+.dash-panel svg text { font-family: inherit; fill: var(--muted); font-size: 11px; }
+.dash-panel svg .lbl { fill: var(--ink); font-weight: 700; }
+.dash-tasks { margin-top: 0.6rem; }
+.dash-tasks table { font-size: 0.74rem; width: 100%; margin: 0; }
+.dash-tasks td, .dash-tasks th { padding: 0.15rem 0.4rem; }
+.ok { color: #2f8a5b; font-weight: 700; }
+.bad { color: var(--rust); font-weight: 700; }
+.mock-tag { font-size: 0.65rem; font-weight: 700; color: var(--rust); text-transform: uppercase; letter-spacing: 0.08em; }
+.eval-example .label + p { font-size: 0.82rem; margin-bottom: 0.4rem; }
+.eval-example ul { font-size: 0.82rem; margin: 0 0 0.4rem; }
+.eval-example li { margin: 0; line-height: 1.4; }
+.eval-example table { font-size: 0.78rem; margin: 0; }
+.eval-example td, .eval-example th { padding: 0.22rem 0.5rem; }
+
+/* History */
+.timeline { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.6rem; margin-top: 0.6rem; position: relative; }
+.timeline::before { content: ""; position: absolute; left: 0; right: 0; top: 1.05rem; border-top: 2px dotted var(--rust); }
+.timeline .ev { position: relative; }
+.timeline .yr { display: inline-block; background: var(--navy); color: #ffffff; font-weight: 700; font-size: 0.78rem; border-radius: 999px; padding: 0.15rem 0.6rem; position: relative; }
+.timeline .ev.now .yr { background: var(--rust); }
+.timeline .ev strong { display: block; margin-top: 0.5rem; font-size: 0.88rem; }
+.timeline .ev span:not(.yr) { display: block; font-size: 0.74rem; color: var(--muted); line-height: 1.35; margin-top: 0.2rem; }
+
+/* Grill */
+.chat { display: flex; flex-direction: column; gap: 0.45rem; }
+.chat .q, .chat .a { font-size: 0.8rem; line-height: 1.4; border-radius: 10px; padding: 0.4rem 0.7rem; max-width: 92%; }
+.chat .q { background: var(--foam); color: var(--navy); }
+.chat .a { background: var(--sand); align-self: flex-end; }
+.chat .who { font-size: 0.62rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); display: block; }
+
+/* Reflection */
+.reflect p { font-size: 0.82rem; margin-bottom: 0.4rem; }
+.reflect .stage { font-size: 0.8rem; }

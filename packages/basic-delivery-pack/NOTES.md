@@ -63,7 +63,7 @@ Tokens: · Time: · Times I stepped in:
 
 Version:
 
-| Run | Tokens (`/usage`) | Time | Times it stopped for me |
+| Run | Tokens (`/usage`) | Time | Times I stepped in |
 | --- | --- | --- | --- |
 | 1 (pushed as `issue-<s>`) |  |  |  |
 | 2 |  |  |  |

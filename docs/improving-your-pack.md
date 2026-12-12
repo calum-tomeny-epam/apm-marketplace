@@ -137,6 +137,7 @@ All optional. Each one is a small addition to your pack, and most are things pro
 Make the screenshots and video easy to check. island-hopper's `npm run evidence` does the recording; these goals are about your pack using it well.
 
 - **Label the evidence.** Have your walkthrough call `caption('Criterion 4: copy the postcard')` before each step, and `highlight()` on the element being proved. Name each shot after its criterion, such as `c4-copied`, so the criteria table and the files match at a glance.
+- **Add a voiceover.** The recorder makes silent videos. Have your pack turn each caption into speech with a text-to-speech tool and add it to the video with `ffmpeg`, or record the narration yourself. It describes the feature criterion by criterion, in step with what's on screen, and never claims more than the video shows (the 🎙️ Narrated badge).
 - **Keyboard-only walkthrough.** Record a second walkthrough that uses only `Tab`, `Enter` and `Space`, so the video shows the feature working without a mouse, with visible focus.
 - **Before and after.** Capture the same screen on `main` and on your branch, so a reviewer sees exactly what changed.
 - **An evidence gallery.** Write `.verification/issue-<n>/index.html`: one section per criterion with its result, its screenshots and its video. A reviewer opens one file instead of a folder.
