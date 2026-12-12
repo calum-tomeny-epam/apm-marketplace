@@ -250,7 +250,6 @@ In week 1, your pack's folder held `plan.md`, `tasks.md`, `report.md` and `verif
   screenshots/        Now required: one per visible criterion, at desktop size and 320 px wide (block C)
   video/              Now required: a walkthrough a person can follow, at both sizes (block C)
   transcript.md       New: the session, saved with /export and read before you commit it (block E)
-  reflection.md       New: the draft Reflection, committed with the evidence, and shown to you before anything is posted (block B)
 ```
 
 **Slow the videos down.** The videos from week 1 run as fast as the browser can go: each caption is gone within a few frames, and clicks land faster than anyone can follow. A video nobody can follow proves nothing, so block C fixes island-hopper's recorder first. Every click is paced, and every caption stays up long enough to read. Watch your video before you cite it: if you can't follow it, neither can a reviewer.
@@ -265,7 +264,7 @@ By 4pm Friday, the automated check reads these, and nothing else.
 | --- | --- | --- | --- | --- |
 | Your spec | An issue in your island-hopper fork, titled `Spec: <feature>` | A, F | The spec you wrote, fixed from what your runs showed | The starter issue's parts, three to five *Given / When / Then* criteria each with an evidence type, and one `[NEEDS CLARIFICATION]` |
 | `main` | island-hopper | C | Your fix to the evidence recorder | Paced actions, and pauses in `caption()` and `shot()`, with `verify` still passing |
-| `issue-<s>` | island-hopper | E | Your pack's first baseline run of your spec | Every item in the `.verification/issue-<s>/` folder: `report.md` with run details and a typed criteria table, `ledger.md`, `verify.log`, screenshots and video at both sizes, `reflection.md` and `transcript.md`. And only `.verification/` changed after the implementation commit |
+| `issue-<s>` | island-hopper | E | Your pack's first baseline run of your spec | Every item in the `.verification/issue-<s>/` folder: `report.md` with run details and a typed criteria table, `ledger.md`, `verify.log`, screenshots and video at both sizes, and `transcript.md`. And only `.verification/` changed after the implementation commit |
 | `main` | apm-marketplace | A to F | Your pack at `0.2.x`, with `/grill-spec` and `NOTES.md` | `/grill-spec` listed in `includes:`, the week 2 sections of `NOTES.md` filled in, and your pack's pull request open |
 | Reflection issue | apm-marketplace | F | Your Reflection on the `issue-<s>` run | The title format in [Reflection issues](improving-your-pack.md#reflection-issues) |
 
@@ -319,7 +318,7 @@ Write your spec for a stranger. Next week it goes to someone else to deliver, an
    2. **Second run: the end of the run.** These four all happen after `verify` passes, and each leaves its own trace, so if one doesn't work you can see which, and reword just that one:
       - **Run details** at the top of `report.md`: the issue link, the branch, the [implementation commit SHA](improving-your-pack.md#which-commit-sha), the pack's name and version, the agent and model, the date, the Node and npm versions, and the token use. The agent can't read `/usage` itself, so it asks you for the figure under **Session** before it commits the evidence. It asks you, too, how many times you stepped in, counted as in week 1: every message you typed, and every prompt you refused. With the tokens and the time, that's what week 3 compares. *Its trace:* the details in `report.md`.
       - **The commit order.** Commit the code and tests first: that's the implementation commit. Write the report naming its SHA, then commit `.verification/` on its own. *Its trace:* after the evidence commit, `git diff --stat <sha>..HEAD` lists only `.verification/`.
-      - **A draft Reflection,** before the evidence commit, in `.verification/issue-<s>/reflection.md`, so it's committed with the rest of the evidence. The pack shows it to you before anything is posted, then reminds you to save the transcript (block E). *Its trace:* `reflection.md`, and the reminder in the session.
+      - **A draft Reflection,** after the evidence commit. It's feedback for the pack's maintainers, not evidence, so it isn't committed: the pack writes it outside your island-hopper folder, such as `../reflection-<s>.md`, and shows it to you before anything is posted. Then it reminds you to save the transcript (block E). *Its trace:* the draft, and the reminder in the session.
       - **Check the evidence is all there, and really committed.** After the evidence commit, the pack lists what's committed in the folder (`git ls-tree -r --name-only HEAD .verification/issue-<s>/`) and checks it against the Required list:
 
         ```text
@@ -329,7 +328,6 @@ Write your spec for a stranger. Next week it goes to someone else to deliver, an
           verify.log         Full output of the project's verify command
           screenshots/       Runtime evidence, as AGENTS.md describes
           video/
-          reflection.md      The draft Reflection
           transcript.md      The saved agent session
         ```
 
@@ -413,7 +411,7 @@ Next week, someone else's pack asks you its question, and your pack asks someone
 - Your spec is an issue in your fork, in the starter issue's shape, grilled, fixed from what your runs showed, and ready for someone else.
 - Your pack has a `/grill-spec` skill that asks one question at a time and never edits the spec.
 - On `issue-<s>`, every criterion has a result, an evidence type and evidence, there's no `Met` without evidence, and only `.verification/` changed after the implementation commit.
-- `.verification/issue-<s>/` has every required item committed: `report.md`, `ledger.md`, `verify.log`, `screenshots/`, `video/`, `reflection.md` and `transcript.md`.
+- `.verification/issue-<s>/` has every required item committed: `report.md`, `ledger.md`, `verify.log`, `screenshots/`, `video/` and `transcript.md`.
 - Your fork's `main` records evidence videos a person can follow, and your runtime evidence shows each visible criterion with captions that can be read.
 - Your pack can stop for an answer and carry on in a new session.
 - Your Reflection is raised, your pull request is open, and you've asked for a grade.

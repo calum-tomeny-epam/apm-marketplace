@@ -417,7 +417,6 @@ If it starts suggesting how to build the feature, it's doing the pack's job. Fix
 <div class="pf-step"><span class="pf-n">🕒</span><div><strong><code>ledger.md</code></strong> What happened and when, written as it goes</div></div>
 <div class="pf-step"><span class="pf-n">✅</span><div><strong><code>verify.log</code></strong> The full output of the project's <code>verify</code></div></div>
 <div class="pf-step uses"><span class="pf-n">🎬</span><div><strong>Screenshots and video</strong> The feature in the running app, desktop and 320 px, paced so a person can follow</div><span class="pf-tag">now required</span></div>
-<div class="pf-step uses"><span class="pf-n">🪞</span><div><strong><code>reflection.md</code></strong> The draft Reflection, shown to you before it's posted as an issue</div><span class="pf-tag">new this week</span></div>
 <div class="pf-step uses"><span class="pf-n">💬</span><div><strong><code>transcript.md</code></strong> The session, saved with <code>/export</code> and read before committing</div><span class="pf-tag">new this week</span></div>
 
 </div>
@@ -731,7 +730,7 @@ Your spec fixed and ready to swap. The check, then your baseline grade.
 <div class="item">☐ Every criterion has a result, a type and evidence</div>
 <div class="item">☐ No <code>Met</code> without evidence</div>
 <div class="item">☐ Only <code>.verification/</code> changed after the implementation commit</div>
-<div class="item">☐ Every item committed in <code>.verification/issue-&lt;s&gt;/</code>, with <code>reflection.md</code> and <code>transcript.md</code></div>
+<div class="item">☐ Every item committed in <code>.verification/issue-&lt;s&gt;/</code>, with <code>transcript.md</code></div>
 <div class="item">☐ Your fork's <code>main</code> records videos you can follow</div>
 <div class="item">☐ Two runs' tokens, time and interventions: your week 3 baseline</div>
 </div>

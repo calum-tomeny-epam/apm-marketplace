@@ -211,7 +211,7 @@ Use the [Reflection issue form](https://github.com/calum-tomeny-epam/apm-marketp
 ```sh
 gh issue create --repo calum-tomeny-epam/apm-marketplace \
   --title "Reflection: alice-delivery-pack v0.2.0 on alice/island-hopper#3" \
-  --body-file .verification/issue-3/reflection.md
+  --body-file ../reflection-3.md
 ```
 
 A good reflection covers:
