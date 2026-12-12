@@ -347,12 +347,12 @@ Next week's swap is a chain, not pairs: nobody delivers the spec of the person d
 <div class="grid grid-cols-[1.2fr_1fr] gap-10">
 <div class="checklist">
 
-<div class="where"><span class="where-n">✓</span> Check your spec for <span class="where-run">before you post it</span></div>
-<div class="item"><strong>The states next to yours</strong> Empty, one item, all items, after a reset</div>
-<div class="item"><strong>Every way in</strong> A fresh load, and after a reload</div>
-<div class="item"><strong>The text next to the control</strong> A label that no longer fits the new behaviour</div>
-<div class="item"><strong>When something fails</strong> What the person sees</div>
-<div class="item"><strong>Any criterion nobody could prove</strong> Rewrite it until you can see the test</div>
+<div class="label">Before you post it, does your spec say…</div>
+<div class="item" v-click><strong>What happens at the edges?</strong> An empty trip, one stop, all six, just after <strong>Reset trip</strong>.</div>
+<div class="item" v-click><strong>What happens after a reload?</strong> Is it still there, or gone?</div>
+<div class="item" v-click><strong>Does the text around it still fit?</strong> A label or hint that no longer matches what the feature does.</div>
+<div class="item" v-click><strong>What does the person see when it fails?</strong> Copying is blocked, or nothing matches the filter.</div>
+<div class="item" v-click><strong>How would someone prove each criterion?</strong> If you can't picture the test, rewrite it.</div>
 
 </div>
 <div>
@@ -377,7 +377,7 @@ As a new issue in your own fork:
 </div>
 
 <!--
-~1:30. These come from real misses in real delivery work: each one is something a spec left out, and an agent then guessed.
+~1:30. These come from real misses in real delivery work: each one is something a spec left out, and an agent then guessed. The starter issue answers each one for the postcard: criteria 1 and 2 cover the edges (an empty trip, one stop), criterion 5 the reload, criterion 4 what you see when copying fails. Ask the room which one their idea would miss.
 Save the spec outside the island-hopper folder, or paste it into GitHub's New issue form: an untracked file in the folder would stop the pack's clean-tree check.
 -->
 
