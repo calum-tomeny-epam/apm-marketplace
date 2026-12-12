@@ -262,7 +262,6 @@ Sources, one per column, linked on the slide:
 <div v-click><span class="sk-step">plan</span><span>How: <code>plan.md</code></span><span><code>plan.md</code>, since week 1</span></div>
 <div v-click><span class="sk-step">tasks</span><span>A checklist: <code>tasks.md</code></span><span><code>tasks.md</code>, since week 1</span></div>
 <div v-click><span class="sk-step">implement</span><span>The code</span><span><code>/deliver-item</code></span></div>
-<div v-click class="sk-ours"><span class="sk-step">?</span><span>Proof that each criterion is met</span><span><code>.verification/</code>: this week</span></div>
 </div>
 
 <div class="note" v-click>One team's delivery pack, not the standard. Learn its shape; don't install it, or it competes with yours.</div>
@@ -270,7 +269,7 @@ Sources, one per column, linked on the slide:
 <!--
 ~2:00. Click through the rows; each one is a "you already have this" moment. The point isn't Spec Kit itself: it's that the shape of your pack is the shape the industry is converging on.
 Spec Kit installs a CLI called specify, and its commands into your agent, one per step (currently /speckit.constitution, /speckit.specify and so on). Each feature gets its own folder with spec.md, plan.md and tasks.md. The constitution's default principles include test-first.
-The last row is the bridge to the rest of today. Spec Kit asks for testable criteria, and its implement step runs the tests, but it doesn't leave proof anyone else can check. That's what this week adds.
+What it doesn't have is a step for proof. Spec Kit asks for testable criteria, and its implement step runs the tests, but it doesn't leave evidence anyone else can check. That's what this week adds, after the spec.
 Clarify: Spec Kit's version asks up to five questions about the spec alone. Your /grill-spec reads the code too, so it finds the gaps between what the spec says and what's already there.
 Why not install it: its commands take an issue to working code. That's a delivery pack, and building your own is the course. Installed together, you'd no longer know whose workflow was running.
 Check the current command names against github.com/github/spec-kit before presenting: they change often.

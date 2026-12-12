@@ -725,8 +725,6 @@
 }
 .sk-map .sk-head span { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--sea); }
 .sk-map .sk-step { font-family: ui-monospace, Consolas, monospace; font-weight: 700; color: var(--navy); }
-.sk-map .sk-ours { background: var(--sand); border: 1px solid var(--rust); border-radius: 6px; margin-top: 0.3rem; }
-.sk-map .sk-ours .sk-step { color: var(--rust); }
 .sk-map + .note { margin-top: 0.9rem; }
 
 /* Week 1, looking back */
