@@ -756,15 +756,28 @@
 .eval-example td, .eval-example th { padding: 0.22rem 0.5rem; }
 
 /* History */
-.spec-history { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.6rem; margin-top: 0.6rem; position: relative; }
-.spec-history::before { content: ""; position: absolute; left: 0; right: 0; top: 1.05rem; border-top: 2px dotted var(--rust); }
-.spec-history .ev { position: relative; display: flex; flex-direction: column; }
-.spec-history .yr { align-self: flex-start; background: var(--navy); color: #ffffff; font-weight: 700; font-size: 0.78rem; border-radius: 999px; padding: 0.15rem 0.6rem; position: relative; }
-.spec-history .ev.now .yr { background: var(--rust); }
-.spec-history .ev strong { margin-top: 0.5rem; font-size: 0.88rem; line-height: 1.25; }
-.spec-history .ev span:not(.yr) { font-size: 0.72rem; color: var(--muted); line-height: 1.35; margin-top: 0.25rem; flex: 1; }
-.spec-history .ev em { font-style: normal; font-size: 0.7rem; font-weight: 700; color: var(--rust); background: var(--sand); border-radius: 6px; padding: 0.2rem 0.4rem; margin-top: 0.45rem; line-height: 1.3; }
-.spec-history .ev .src { font-size: 0.6rem; color: var(--sea); margin-top: 0.3rem; line-height: 1.3; text-decoration: underline dotted; text-underline-offset: 2px; }
+.spec-map { width: 100%; height: auto; display: block; margin-top: 0.2rem; font-family: inherit; }
+.spec-map .pill { fill: var(--navy); }
+.spec-map .pill.now { fill: var(--rust); }
+.spec-map .yr { fill: #ffffff; font-size: 12px; font-weight: 700; text-anchor: middle; }
+.spec-map .t { fill: var(--navy); font-size: 14px; font-weight: 800; }
+.spec-map .d { fill: var(--muted); font-size: 11.5px; }
+.spec-map .src { fill: var(--sea); font-size: 9.5px; text-decoration: underline dotted; }
+.spec-map .arrow { fill: none; stroke: var(--rust); stroke-width: 1.6; }
+.spec-map .arrow-head { fill: var(--rust); }
+.spec-map .card { fill: #ffffff; stroke: #d0dbe3; stroke-width: 1; }
+.spec-map .card-head { fill: #f3f6f8; }
+.spec-map .hl { fill: var(--sand); stroke: var(--rust); stroke-width: 1; }
+.spec-map .hl-card { fill: none; stroke: var(--rust); stroke-width: 2.5; }
+.spec-map .open { fill: #1f883d; }
+.spec-map .open-t { fill: #ffffff; font-size: 10px; font-weight: 700; text-anchor: middle; }
+.spec-map .it { fill: var(--ink); font-size: 14px; font-weight: 700; }
+.spec-map .num { fill: var(--muted); font-weight: 400; }
+.spec-map .lbl { fill: var(--sea); font-size: 8.5px; font-weight: 700; letter-spacing: 0.08em; }
+.spec-map .tx { fill: var(--ink); font-size: 10.5px; }
+.spec-map .mono { fill: var(--ink); font-size: 10px; font-family: ui-monospace, Consolas, monospace; }
+.spec-map .b { font-weight: 700; }
+.spec-map .nc { fill: var(--rust); }
 
 /* Grill */
 .chat { display: flex; flex-direction: column; gap: 0.45rem; }

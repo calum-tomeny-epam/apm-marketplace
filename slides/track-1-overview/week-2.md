@@ -129,19 +129,91 @@ None of this is new: requirements before design is decades old. What's new is wh
 
 # A short history of specs
 
-<div class="spec-history">
-<div class="ev" v-click><span class="yr">1970</span><strong>Write it down first</strong><span>Winston Royce draws requirements, then design, code and test, and warns that doing it in one pass invites failure. Later readers keep the diagram, drop the warning, and call it "waterfall".</span><em>The issue exists before the code</em><a class="src" href="https://web.archive.org/web/20161207193351/http://www-scf.usc.edu/~csci201/lectures/Lecture11/royce1970.pdf" target="_blank">Royce, WESCON 1970 ↗</a></div>
-<div class="ev" v-click><span class="yr">1998</span><strong>Numbered and verifiable</strong><span>IEEE 830 lists what makes a requirement good: correct, unambiguous, complete, consistent, ranked, verifiable, modifiable and traceable. Verifiable means someone, or something, can check it.</span><em>FR-1 to FR-5</em><a class="src" href="https://standards.ieee.org/ieee/830/1222/" target="_blank">IEEE Std 830-1998 ↗</a></div>
-<div class="ev" v-click><span class="yr">2001</span><strong>Who, what and why</strong><span>Rachel Davies' team at Connextra writes stories as "As a…, I want…, so that…". A story is short on purpose: a card, a conversation, then a confirmation that it's done.</span><em>"As an explorer, I want…"</em><a class="src" href="https://agilealliance.org/glossary/user-story-template/" target="_blank">Agile Alliance: the Connextra template ↗</a></div>
-<div class="ev" v-click><span class="yr">2002</span><strong>The test is the spec</strong><span>Kent Beck's test-driven development: write a test for one behaviour, watch it fail, make it pass, then tidy up. The test says exactly what done means, and keeps saying it.</span><em>A test for every criterion</em><a class="src" href="https://www.oreilly.com/library/view/test-driven-development/0321146530/" target="_blank">Beck, <i>TDD: By Example</i> ↗</a></div>
-<div class="ev" v-click><span class="yr">2006</span><strong>Given / When / Then</strong><span>Dan North recasts tests as behaviours, and with Chris Matts writes acceptance criteria as Given / When / Then. From 2008, Cucumber runs them as tests.</span><em>Acceptance criteria 1 to 7</em><a class="src" href="https://dannorth.net/introducing-bdd/" target="_blank">North, "Introducing BDD" ↗</a></div>
-<div class="ev now" v-click><span class="yr">2025</span><strong>Specs for agents</strong><span>GitHub's Spec Kit: an agent turns the spec into a plan, tasks and code, and <code>[NEEDS CLARIFICATION]</code> marks what it must ask, not guess. GitHub tried it first in 2024, in Copilot Workspace.</span><em>[NEEDS CLARIFICATION]</em><a class="src" href="https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/" target="_blank">GitHub blog: Spec Kit ↗</a></div>
-</div>
+<svg class="spec-map" viewBox="0 0 900 362" role="img" aria-label="Six ideas from 1970 to 2025, each pointing to the part of starter issue 1 it shaped">
+<defs><marker id="spec-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" class="arrow-head" /></marker></defs>
+<rect class="card" x="504" y="1" width="394" height="358" rx="10" />
+<rect v-click="1" class="hl-card" x="504" y="1" width="394" height="358" rx="10" />
+<rect v-click="2" class="hl" x="510" y="182" width="384" height="30" rx="5" />
+<rect v-click="3" class="hl" x="510" y="88" width="384" height="30" rx="5" />
+<rect v-click="4" class="hl" x="510" y="228" width="384" height="16" rx="5" />
+<rect v-click="5" class="hl" x="510" y="246" width="384" height="30" rx="5" />
+<rect v-click="6" class="hl" x="510" y="295" width="384" height="30" rx="5" />
+<path class="card-head" d="M 504 11 a 10 10 0 0 1 10 -10 h 374 a 10 10 0 0 1 10 10 v 24 h -394 z" />
+<rect class="open" x="514" y="9" width="46" height="18" rx="9" /><text class="open-t" x="537" y="22">Open</text>
+<text class="it" x="568" y="23">Spec: Trip postcard <tspan class="num">#1</tspan></text>
+<text class="lbl" x="516" y="52">WHY</text>
+<text class="tx" x="516" y="66">Planning is more fun when you can share it…</text>
+<text class="lbl" x="516" y="86">USER STORY</text>
+<text class="tx" x="516" y="100"><tspan class="b">P1:</tspan> As an explorer, I want to turn my trip into a</text>
+<text class="tx" x="516" y="113">cheerful postcard, so that I can show my friends…</text>
+<text class="lbl" x="516" y="133">EXAMPLE</text>
+<text class="mono" x="516" y="147">Greetings from Cyprus!</text>
+<text class="mono" x="516" y="160">Nicosia → Troodos → Paphos  …</text>
+<text class="lbl" x="516" y="180">FUNCTIONAL REQUIREMENTS</text>
+<text class="tx" x="516" y="194"><tspan class="b">FR-1</tspan> The My Trip panel offers a Write my postcard</text>
+<text class="tx" x="516" y="207">action whenever the trip has a stop. <tspan class="b">FR-2</tspan> … <tspan class="b">FR-5</tspan></text>
+<text class="lbl" x="516" y="224">ACCEPTANCE CRITERIA</text>
+<text class="tx" x="516" y="240">Each criterion is a scenario that can be tested.</text>
+<text class="tx" x="516" y="258">1. <tspan class="b">Given</tspan> an empty trip, <tspan class="b">then</tspan> there is no Write my</text>
+<text class="tx" x="516" y="271">postcard button. … 2 to 7, each <tspan class="b">Given / When / Then</tspan></text>
+<text class="lbl" x="516" y="292">NEEDS CLARIFICATION</text>
+<text class="tx" x="516" y="306"><tspan class="b nc">[NEEDS CLARIFICATION]</tspan> Should screen readers read</text>
+<text class="tx" x="516" y="319">out the emoji line, or skip it as decoration?</text>
+<text class="lbl" x="516" y="345">EDGE CASES · OUT OF SCOPE</text>
+<g v-click="1">
+<rect class="pill " x="0" y="4" width="46" height="20" rx="10" /><text class="yr" x="23" y="18">1970</text>
+<text class="t" x="56" y="19">Write it down first</text>
+<text class="d" x="56" y="35">Royce: requirements, then design, code, test.</text>
+<text class="d" x="56" y="49">He warned that one pass invites failure.</text>
+<a href="https://web.archive.org/web/20161207193351/http://www-scf.usc.edu/~csci201/lectures/Lecture11/royce1970.pdf" target="_blank"><text class="src" x="56" y="62">Royce, WESCON 1970 ↗</text></a>
+<path class="arrow" d="M 345 14 C 425 14, 430 17, 500 17" marker-end="url(#spec-arrow)" />
+</g>
+<g v-click="2">
+<rect class="pill " x="0" y="62" width="46" height="20" rx="10" /><text class="yr" x="23" y="76">1998</text>
+<text class="t" x="56" y="77">Numbered and verifiable</text>
+<text class="d" x="56" y="93">IEEE 830: every requirement unambiguous,</text>
+<text class="d" x="56" y="107">verifiable and traceable.</text>
+<a href="https://standards.ieee.org/ieee/830/1222/" target="_blank"><text class="src" x="56" y="120">IEEE Std 830-1998 ↗</text></a>
+<path class="arrow" d="M 345 72 C 425 72, 430 196, 500 196" marker-end="url(#spec-arrow)" />
+</g>
+<g v-click="3">
+<rect class="pill " x="0" y="120" width="46" height="20" rx="10" /><text class="yr" x="23" y="134">2001</text>
+<text class="t" x="56" y="135">Who, what and why</text>
+<text class="d" x="56" y="151">Connextra’s “As a…, I want…, so that…”:</text>
+<text class="d" x="56" y="165">a card, then a conversation.</text>
+<a href="https://agilealliance.org/glossary/user-story-template/" target="_blank"><text class="src" x="56" y="178">Agile Alliance: the Connextra template ↗</text></a>
+<path class="arrow" d="M 345 130 C 425 130, 430 102, 500 102" marker-end="url(#spec-arrow)" />
+</g>
+<g v-click="4">
+<rect class="pill " x="0" y="178" width="46" height="20" rx="10" /><text class="yr" x="23" y="192">2002</text>
+<text class="t" x="56" y="193">The test is the spec</text>
+<text class="d" x="56" y="209">Beck’s TDD: write the test first, watch it</text>
+<text class="d" x="56" y="223">fail, then make it pass.</text>
+<a href="https://www.oreilly.com/library/view/test-driven-development/0321146530/" target="_blank"><text class="src" x="56" y="236">Beck, TDD: By Example ↗</text></a>
+<path class="arrow" d="M 345 188 C 425 188, 430 236, 500 236" marker-end="url(#spec-arrow)" />
+</g>
+<g v-click="5">
+<rect class="pill " x="0" y="236" width="46" height="20" rx="10" /><text class="yr" x="23" y="250">2006</text>
+<text class="t" x="56" y="251">Given / When / Then</text>
+<text class="d" x="56" y="267">North’s BDD: examples that a person and a</text>
+<text class="d" x="56" y="281">tool can both read.</text>
+<a href="https://dannorth.net/introducing-bdd/" target="_blank"><text class="src" x="56" y="294">North, “Introducing BDD” ↗</text></a>
+<path class="arrow" d="M 345 246 C 425 246, 430 262, 500 262" marker-end="url(#spec-arrow)" />
+</g>
+<g v-click="6">
+<rect class="pill now" x="0" y="294" width="46" height="20" rx="10" /><text class="yr" x="23" y="308">2025</text>
+<text class="t" x="56" y="309">Specs for agents</text>
+<text class="d" x="56" y="325">Spec Kit: an agent plans and codes from the</text>
+<text class="d" x="56" y="339">spec, and asks before it guesses.</text>
+<a href="https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/" target="_blank"><text class="src" x="56" y="352">GitHub blog: Spec Kit ↗</text></a>
+<path class="arrow" d="M 345 304 C 425 304, 430 310, 500 310" marker-end="url(#spec-arrow)" />
+</g>
+</svg>
 
-<div class="big-line mt-5" v-click>Every part of your starter issue has a date. What's new is the reader: an agent acts on every word, at once.</div>
+<div class="note" v-click="7">Fifty-five years of ideas, in one issue. What's new is the reader: an agent acts on every word, at once.</div>
 
 <!--
-~1:30. Not a history lesson, and don't read the columns out: the detail is there for anyone reading the deck later. Each click is a part of the starter issue: point at the rust line under each one, and have the issue open if you can. Pick one or two stories to tell:
+~1:30. Not a history lesson, and don't read the columns out: the detail is there for anyone reading the deck later. The right-hand side is starter issue #1, cut down. Each click adds an idea on the left, with an arrow to the part of the issue it shaped, and lights that part up. Pick one or two stories to tell:
 1970: Royce's paper is remembered as "waterfall", but he warned against exactly that: one pass, with testing at the end, finds the problems when they're most expensive. His fix was feedback loops and a prototype first. What lasted is writing the requirements down before building.
 1998: IEEE 830's list of what a good requirement is. Verifiable is the one this course cares about.
 2001: the card, conversation, confirmation idea is Ron Jeffries'. The story is a reminder to talk, not the whole spec: that's why the starter issue has requirements and criteria as well.
