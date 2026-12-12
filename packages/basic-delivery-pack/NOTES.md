@@ -47,7 +47,7 @@ Tokens: · Time: · Times I stepped in:
 - What my week 1 run was missing, or had wrong, against the Required table:
 - What my pack asked and guessed on its first run of my spec:
 
-*(Add a change-log row in section D for each run.)*
+*(Add a change-log row in section D for each change.)*
 
 ## 2C. Runtime evidence
 
