@@ -38,11 +38,11 @@ selectable: true
 
 <div v-click><span class="t">7 min</span><div><strong>Your spec</strong> Write the issue your pack delivers this week, and that someone else gets next week</div></div>
 
-<div v-click><span class="t">20 min</span><div><strong>Proving it</strong> Claims and evidence, three demos, and a Reflection at the end of each run</div></div>
+<div v-click><span class="t">14 min</span><div><strong>Proving it</strong> Claims and evidence, videos a person can follow, and a Reflection at the end of each run</div></div>
 
 <div v-click><span class="t">5 min</span><div><strong>The week ahead</strong> What you push, and Friday's checkpoint</div></div>
 
-<div v-click><span class="t">13 min</span><div><strong>Start, and questions</strong> Begin block A: your spec</div></div>
+<div v-click><span class="t">19 min</span><div><strong>Start, and questions</strong> Begin block A: your spec</div></div>
 
 </div>
 
@@ -450,7 +450,7 @@ If it starts suggesting how to build the feature, it's doing the pack's job. Fix
 <div class="pf-steps">
 
 <div class="pf-step"><span class="pf-n">📄</span><div><strong><code>report.md</code></strong> Run details, then one row per criterion: result, evidence type, evidence</div></div>
-<div class="pf-step"><span class="pf-n">🕒</span><div><strong><code>ledger.md</code></strong> What happened and when, written as it goes</div></div>
+<div class="pf-step"><span class="pf-n">🕒</span><div><strong><code>ledger.md</code></strong> What happened and when, written as it goes: the pack's memory between sessions</div></div>
 <div class="pf-step"><span class="pf-n">✅</span><div><strong><code>verify.log</code></strong> The full output of the project's <code>verify</code></div></div>
 <div class="pf-step uses"><span class="pf-n">🎬</span><div><strong>Screenshots and video</strong> The feature in the running app, desktop and 320 px, paced so a person can follow</div><span class="pf-tag">now required</span></div>
 <div class="pf-step uses"><span class="pf-n">💬</span><div><strong><code>transcript.md</code></strong> The audit trail: the session itself, to check the report and ledger against</div><span class="pf-tag">new this week</span></div>
@@ -467,16 +467,19 @@ If it starts suggesting how to build the feature, it's doing the pack's job. Fix
 
 <div class="pf-card out">
 <div class="pf-title">All of it, in git</div>
-<div class="pf-row">The pack checks what <code>git ls-tree</code> lists, not what's on disk, and stops if anything is missing</div>
+<div class="pf-row"><strong>Two commits</strong> The code and tests, then the evidence. After the code's SHA, only <code>.verification/</code> may change</div>
+<div class="pf-row"><strong>Checked in git</strong> The pack checks what <code>git ls-tree</code> lists, not what's on disk, and stops if anything is missing</div>
 </div>
 
 </div>
 </div>
 
 <!--
-~2:00. All of this lives in .verification/issue-<n>/ on the delivery branch. The full list is the Required section of Improving your pack.
+~3:00. All of this lives in .verification/issue-<n>/ on the delivery branch. The full list is the Required section of Improving your pack.
 A video doesn't replace a test. It shows one run, one path. It can't show what you can't see: "Postcard copied." on screen doesn't prove what's on the clipboard. A row with only a video says why no test can do the job.
 The transcript is the odd one out: it's not evidence that a criterion is met. It's the audit trail, the one record neither the agent nor the pack wrote, so it shows what was really run, where you stepped in, and whether the pack asked or guessed. Required once, for block E's first run.
+The ledger is also the pack's memory. Next week another spec's author may answer a day later, when the session is long gone: a new session reads the ledger and carries on from the last finished step. Block D teaches the pack to write "waiting" and stop. Never delete a row: a run that didn't count stays, marked with why.
+Two commits: a file can't contain the SHA of the commit it's in, so the report names the commit before it. After that, only evidence may change, and the grader checks with git diff --stat <sha>..HEAD. git ls-tree lists everything committed in the folder, not just what the last commit changed, so it catches a missing file and a .gitignore rule silently dropping one.
 -->
 
 ---
@@ -511,60 +514,10 @@ The last one is the commit order: the report names a1b2 as the implementation co
 -->
 
 ---
-
-# Demo 1: commit order
-
-<div class="script">
-<div>
-
-<div class="sc"><span class="sc-n">1</span><div><span class="sc-where">The pack · after verify passes</span><code>git add src tests</code><code>git commit -m "Deliver #1: Trip postcard"</code><span class="sc-say">The implementation commit: code, tests and the walkthrough</span></div></div>
-
-<div class="sc"><span class="sc-n">2</span><div><span class="sc-where">The pack · then</span><code>git rev-parse --short HEAD</code><span class="sc-say">The SHA goes into the report's run details</span></div></div>
-
-</div>
-<div>
-
-<div class="sc"><span class="sc-n">3</span><div><span class="sc-where">The pack · last</span><code>git add .verification/issue-1</code><code>git commit -m "Add evidence for #1"</code><code>git ls-tree -r --name-only HEAD .verification/issue-1/</code><span class="sc-say">Check every required file is in git, not just on disk</span></div></div>
-
-<div class="sc"><span class="sc-n">4</span><div><span class="sc-where">You, or the grader</span><code>git diff --stat &lt;sha&gt;..HEAD</code><span class="sc-say">Only .verification/ may appear</span></div></div>
-
-</div>
-</div>
-
-<!--
-~3:00. Show it on a prepared branch. Why two commits: a file can't contain the SHA of the commit it's in, so the report names the commit before it. After that, only evidence may change: the grader checks it, and it's how anyone knows the evidence describes this code.
-git ls-tree lists everything committed in the folder, not just what the last commit changed, so it catches a missing file and a .gitignore rule silently dropping one. island-hopper makes an exception for .verification/, but other projects won't.
--->
-
----
-
-# Demo 2: a ledger, written as it goes
-
-<div class="big-line"><code>.verification/issue-1/ledger.md</code></div>
-
-| Time (UTC) | Step | Action | Result |
-| --- | --- | --- | --- |
-| 14:02 | Check the start | `npm run verify` | Passed, 38 tests |
-| 14:05 | Ask | Asked about the emoji line | Waiting for an answer on the issue: run ended |
-| 16:40 | Resume | Read the answer in the issue comments | Skip it as decoration, from the author |
-| 16:52 | Tests first | Added `tests/component/Postcard.test.tsx` | 5 failing: there's no postcard yet |
-
-<div class="grid grid-cols-3 gap-5 mt-4">
-<div class="tool-card" v-click><strong>As it goes</strong><span>A row when each stage ends, not a summary written at the end.</span></div>
-<div class="tool-card" v-click><strong>If it writes tests first</strong><span>They fail because the feature is missing, not a typo. That earns 🧪 Test First.</span></div>
-<div class="tool-card" v-click><strong>Its memory</strong><span>A new session reads the ledger and carries on from the last finished step.</span></div>
-</div>
-
-<!--
-~3:00. The ledger is evidence, and it's also the pack's memory. You'll need that next week: another spec's author may answer a day later, when the session is long gone. Block D teaches the pack to write "waiting" and stop, and to pick up from the ledger when you run it again. You practise it on your own spec, answering as the author.
-Never delete a row. A run that didn't count stays, marked with why.
--->
-
----
 class: demo
 ---
 
-# Demo 3: show it working
+# Videos a person can follow
 
 <div class="grid grid-cols-[1.2fr_1fr] gap-8">
 <div>
@@ -581,42 +534,21 @@ class: demo
 
 </div>
 <div class="compare">
-<div v-click>Play a week 1 video. Did you read the caption? <strong>It's there for a few frames.</strong></div>
-<div v-click>Your first job in block C: <strong>fix the recorder</strong>, not the walkthrough, so every video can be followed</div>
-<div v-click>Paced clicks, captions held long enough to read, each moment held on screen</div>
-<div v-click>Then <strong>watch your own video.</strong> A caption is a claim. The frame under it is the evidence</div>
+
+<div v-click>⏩ Play a week 1 video. Did you read the caption? <strong>It's there for a few frames.</strong></div>
+<div v-click>⏱️ Block C's first job: <strong>fix the recorder once, on <code>main</code></strong>. Paced clicks, captions held long enough to read, each proven moment held on screen</div>
+<div v-click>👀 Then <strong>watch your own video.</strong> A caption is a claim. The frame under it is the evidence</div>
+<div v-click>🎙️ Extra points: <strong>a voiceover</strong> that says what the video shows, never more. It earns 🎙️ Narrated</div>
+
 </div>
 </div>
 
 <!--
 ~3:00. Play the unpaced issue-1 video first: about three seconds, captions flash past. Ask whether anyone read one. The screenshots have the captions; the video doesn't, because nothing holds them.
-Don't show the fix. Say what good looks like: every click visible, every caption readable, each proven moment held. It goes in island-hopper's evidence config and fixtures, so it's committed to each fork's main and every walkthrough benefits. Tests stay fast: only npm run evidence uses those files.
+Don't show the fix. Say what good looks like: every click visible, every caption readable, each proven moment held. It goes in island-hopper's evidence config and fixtures, so it's committed to each fork's main and every walkthrough gets it. Tests stay fast.
 If time allows, play a paced video for comparison (keep one ready on a spare branch), but don't open its diff.
 The walkthrough is part of the change, so it goes in the implementation commit; the recordings are evidence and go in the evidence commit.
--->
-
----
-
-# Videos a person can follow
-
-<div class="toolbox">
-
-<div class="tool-card" v-click><div class="tool-ic">⏩</div><strong>Week 1: too fast</strong><span>About three seconds, start to end. Captions gone in a few frames, clicks faster than anyone can see. It proves nothing to someone who can't follow it.</span></div>
-
-<div class="tool-card" v-click><div class="tool-ic">⏱️</div><strong>Week 2: slowed down</strong><span>Fix the recorder once, on <code>main</code>: paced clicks, captions held long enough to read, each proven moment held on screen. Tests stay fast.</span></div>
-
-<div class="tool-card" v-click><div class="tool-ic">🎙️</div><strong>Extra points: a voiceover</strong><span>Narrate the feature, criterion by criterion, in step with the screen. Turn each caption into speech and add it with <code>ffmpeg</code>, or record it yourself.</span></div>
-
-</div>
-
-<div class="big-line mt-6" v-click>The voiceover says what the video shows, never more.</div>
-
-<div class="note" v-click>A voiceover earns the 🎙️ Narrated badge. Watch, and listen to, your own video before you cite it: if you can't follow it, neither can a reviewer.</div>
-
-<!--
-~1:00. The first card is what everyone saw last week, so they already know the problem. The second is block C's first job.
-The third is optional. The recorder makes silent videos, so the pack adds the sound: a text-to-speech tool reads each caption, and ffmpeg puts the audio on the video. Some people will want to record their own voice: that counts too.
-The rule in the big line matters: a voiceover is another claim. If it says "the postcard updates" over a frame where it hasn't yet, that's a false Met in audio form.
+The voiceover is optional. The recorder makes silent videos, so the pack adds the sound: a text-to-speech tool reads each caption, and ffmpeg puts the audio on the video. Recording your own voice counts too. A voiceover is another claim: if it says "the postcard updates" over a frame where it hasn't yet, that's a false Met in audio form.
 -->
 
 ---
@@ -835,5 +767,5 @@ class: text-center closing
 <SeaScene class="sea-band" />
 
 <!--
-~13:00. Everyone starts block A now: open the starter issue, pick a feature, write the spec. Walk the room and look at criteria: can you see the test for each one? Take questions as they come.
+~19:00. Everyone starts block A now: open the starter issue, pick a feature, write the spec. Walk the room and look at criteria: can you see the test for each one? Take questions as they come.
 -->

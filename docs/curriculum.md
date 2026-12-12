@@ -418,7 +418,7 @@ Next week, someone else's pack asks you its question, and your pack asks someone
 
 ### Sessions
 
-- **Monday:** spec-driven development and Spec Kit, writing a spec and grilling it, demos of the commit order, the ledger and runtime evidence, and everyone starts block A.
+- **Monday:** spec-driven development and Spec Kit, writing a spec and grilling it, the evidence and videos a person can follow, and everyone starts block A.
 - **Wednesday:** the drop-in, as in week 1. Bring a `Met` you're not sure about, or a criterion you can't make provable.
 - **Friday, 4pm:** the automated check, then baseline grades and feedback.
 
