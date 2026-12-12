@@ -623,7 +623,7 @@ It shows you the text and asks. Then it raises the issue:
 
 <div class="stages">
 <div class="stage now" v-click><span class="sn">1</span><div><strong>Hooks record facts</strong> as it works: tools, failures, waits. Never the prompt text.</div></div>
-<div class="stage now" v-click><span class="sn">2</span><div><strong>A retrospective skill</strong> reads those facts and the run's files, not its memory</div></div>
+<div class="stage now" v-click><span class="sn">2</span><div><strong>A reflection skill</strong> reads those facts and the run's files, not its memory</div></div>
 <div class="stage now" v-click><span class="sn">3</span><div><strong>It asks you four questions</strong>, from "how well did it work, 1 to 5" to "one thing you'd change"</div></div>
 <div class="stage now" v-click><span class="sn">4</span><div><strong>A script checks the text</strong> for secrets, names and paths, then posts one issue per finding to the pack's repository</div></div>
 </div>
@@ -635,7 +635,7 @@ It shows you the text and asks. Then it raises the issue:
 
 <!--
 ~2:00. The left is what you build this week: it's block B's last step and block F's Reflection. The pack drafts, you approve, it posts.
-The right is a quality-engineering pack used on real delivery work, built with the same tools. It does the same thing with no memory involved: hooks collect facts during the run, so the retrospective is built from files, not from what the agent remembers or would like to say. Posting is the only thing that leaves the machine, so one script does it, after a leak check on the exact text.
+The right is a quality-engineering pack used on real delivery work, built with the same tools. It does the same thing with no memory involved: hooks collect facts during the run, so the reflection is built from files, not from what the agent remembers or would like to say. Posting is the only thing that leaves the machine, so one script does it, after a leak check on the exact text.
 Ask: why not let the agent just write the reflection from memory? Because its closing summary is a claim, and you've spent two weeks learning not to trust those.
 -->
 

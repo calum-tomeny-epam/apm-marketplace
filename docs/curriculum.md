@@ -378,7 +378,17 @@ Next week, someone else's pack asks you its question, and your pack asks someone
 
 1. **Freeze a version.** Pick the version that meets blocks B, C and D's **Done when**, and don't change it this block.
 2. **Run it on your spec** in a new session, and answer its question on the issue. Note the time, and give the pack the **Session** figure from `/usage` when it asks. The run takes two sessions, one before the answer and one after, so give it both figures added together.
-3. **Save the transcript.** After the run, `/export` each session to `.verification/issue-<s>/transcript.md`, in order. **Read it before you commit it:** your fork is public, so remove any secrets, tokens or private paths. Commit it on its own (`git commit -m "Add transcript"`): it's only in `.verification/`, so the commit order still holds.
+3. **Save the transcript.** The run took two sessions, so save each one, then join them:
+   1. **At the end of each session,** before you close it, save it outside your island-hopper folder: `/export ../transcripts/issue-<s>-1.md` for the session that stopped for the answer, then `/export ../transcripts/issue-<s>-2.md` for the one that carried on. Outside the folder, so an untracked file can't trip the pack's clean-tree check when it resumes.
+   2. **Join them, in order,** into the evidence folder, on `issue-<s>` after the pack's evidence commit:
+
+      ```sh
+      cat ../transcripts/issue-<s>-1.md ../transcripts/issue-<s>-2.md > .verification/issue-<s>/transcript.md
+      ```
+
+      In Windows PowerShell, use `Get-Content` and `Set-Content -Encoding utf8` instead, because its `>` doesn't write UTF-8.
+   3. **Read it before you commit it:** your fork is public, and the transcript holds every command and its output. Search it for tokens, passwords and your home folder's path, then read it through, and remove anything that shouldn't be public.
+   4. **Commit it on its own** (`git commit -m "Add transcript"`): it's only in `.verification/`, so the commit order still holds.
 4. **Check the folder is complete** before you push: `git ls-tree -r --name-only HEAD .verification/issue-<s>/` must list every item in block B's list, `transcript.md` included, with screenshots and a video at both sizes.
 5. 📤 **Push it** (branch `issue-<s>`): `git push -u origin issue-<s>`. Then move it out of the second run's way: `git switch main`, then `git branch -m issue-<s> issue-<s>-run-1`.
 6. **Run it again,** with the same version, in a new session. It stops at the same question, as run 1 did: don't post the question or the answer again. Start another new session and run `/deliver-item <s>`. It reads the answer already on the issue and carries on, so both runs take the same path. Note its tokens, time and interventions, across both sessions. You don't need to push this one: it's for the numbers. Then `git switch main` and `git branch -D issue-<s>`.
