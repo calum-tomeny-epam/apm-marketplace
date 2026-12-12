@@ -252,36 +252,27 @@ Sources, one per column, linked on the slide:
 
 # Spec Kit
 
-<div class="grid grid-cols-[1.1fr_1fr] gap-10">
-<div>
+<div class="sk-intro">GitHub's open-source toolkit for spec-driven development: spec templates, plus a command for each step from idea to code. <strong>Your pack already has most of it.</strong></div>
 
-<div class="label">What it is</div>
-
-GitHub's open-source toolkit for spec-driven development: **templates**, plus **agent commands** that take a feature from a description to working code.
-
-<div class="flow"><span>constitution</span>➜<span>specify</span>➜<span>plan</span>➜<span>tasks</span>➜<span>implement</span></div>
-
-<div class="label">Where you've already met it</div>
-
-The starter issue follows its spec template, and links it. `[NEEDS CLARIFICATION]` is its marker for a question the agent must ask, not guess. Your `plan.md` and `tasks.md` are its steps.
-
+<div class="sk-map">
+<div class="sk-head"><span>Spec Kit step</span><span>What it writes</span><span>Yours</span></div>
+<div v-click><span class="sk-step">constitution</span><span>The project's standing rules</span><span>island-hopper's <code>AGENTS.md</code></span></div>
+<div v-click><span class="sk-step">specify</span><span>What to build and why: <code>spec.md</code></span><span>The starter issue, then your spec</span></div>
+<div v-click><span class="sk-step">clarify</span><span>Questions about the spec</span><span><code>/grill-spec</code>, this week: it reads the code too</span></div>
+<div v-click><span class="sk-step">plan</span><span>How: <code>plan.md</code></span><span><code>plan.md</code>, since week 1</span></div>
+<div v-click><span class="sk-step">tasks</span><span>A checklist: <code>tasks.md</code></span><span><code>tasks.md</code>, since week 1</span></div>
+<div v-click><span class="sk-step">implement</span><span>The code</span><span><code>/deliver-item</code></span></div>
+<div v-click class="sk-ours"><span class="sk-step">?</span><span>Proof that each criterion is met</span><span><code>.verification/</code>: this week</span></div>
 </div>
-<div>
 
-<div class="label">Is it the standard?</div>
-
-No. It packages the ideas on the last slide: user stories, *Given / When / Then*, "MUST". Learn the shape, and it carries over to the next tool.
-
-<div class="label">Why we don't install it</div>
-
-Its commands take an issue to working code, leaving documents behind. That's a delivery pack, and building your own is the course. Installed together, you'd no longer know whose workflow was running.
-
-</div>
-</div>
+<div class="note" v-click>One team's delivery pack, not the standard. Learn its shape; don't install it, or it competes with yours.</div>
 
 <!--
-~2:00. Spec Kit installs a CLI called specify, and slash commands into your agent. The constitution is the project's standing principles, written once; one of its default principles is test-first. Each feature gets its own folder with spec.md, plan.md and tasks.md. There are optional steps too, such as clarify and a consistency check.
-Notice the shape: it's a delivery pack. That's the point of showing it. It's one team's answer to the question you're answering this month.
+~2:00. Click through the rows; each one is a "you already have this" moment. The point isn't Spec Kit itself: it's that the shape of your pack is the shape the industry is converging on.
+Spec Kit installs a CLI called specify, and its commands into your agent, one per step (currently /speckit.constitution, /speckit.specify and so on). Each feature gets its own folder with spec.md, plan.md and tasks.md. The constitution's default principles include test-first.
+The last row is the bridge to the rest of today. Spec Kit asks for testable criteria, and its implement step runs the tests, but it doesn't leave proof anyone else can check. That's what this week adds.
+Clarify: Spec Kit's version asks up to five questions about the spec alone. Your /grill-spec reads the code too, so it finds the gaps between what the spec says and what's already there.
+Why not install it: its commands take an issue to working code. That's a delivery pack, and building your own is the course. Installed together, you'd no longer know whose workflow was running.
 Check the current command names against github.com/github/spec-kit before presenting: they change often.
 -->
 
