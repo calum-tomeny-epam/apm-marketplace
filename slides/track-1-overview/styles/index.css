@@ -714,15 +714,15 @@
   grid-template-columns: 7.5rem 1fr 1fr;
   gap: 1rem;
   align-items: baseline;
-  padding: 0.3rem 0;
+  padding: 0.5rem 0;
   border-bottom: 1px dashed #cfdde6;
-  font-size: 0.84rem;
+  font-size: 1.02rem;
   line-height: 1.35;
 }
 .lookback .lb-block { font-weight: 800; color: var(--rust); }
 .lookback .lb-head { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--sea); }
-.lookback .lb-next { color: var(--muted); }
-.lookback + .note { margin-top: 0.6rem; }
+.lookback .lb-next { color: var(--sea); font-style: italic; font-weight: 600; }
+.lookback + .note { margin-top: 1rem; }
 
 /* Evals */
 .break-table { margin-top: 1rem; }

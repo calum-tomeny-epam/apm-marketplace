@@ -71,26 +71,31 @@ Before the session, add two or three things Friday's check found most often, and
 
 <div class="lookback">
 
-<div><span class="lb-head">Block</span><span class="lb-head">What you learnt, and why it matters</span><span class="lb-head">Where it goes this week</span></div>
+<div><span class="lb-head">Block</span><span class="lb-head">What you saw</span><span class="lb-head">Ask yourself</span></div>
 
-<div v-click><span class="lb-block">A. Observe</span><span><strong>An agent decides things nobody asked for.</strong> You only found them by asking, after the run. You can't improve what you haven't watched.</span><span class="lb-next">You write those decisions down first: that's a spec.</span></div>
+<div v-click><span class="lb-block">A. Observe</span><span><strong>The agent decided things nobody asked for.</strong></span><span class="lb-next">Who should have decided them, and when?</span></div>
 
-<div v-click><span class="lb-block">B. Audit</span><span><strong>A <code>Met</code> is a claim, not proof.</strong> The agent wrote the test and the code from the same reading, so a passing test can still miss the criterion.</span><span class="lb-next">Every <code>Met</code> points to evidence anyone can check.</span></div>
+<div v-click><span class="lb-block">B. Audit</span><span><strong>A green <code>Met</code> was a claim.</strong></span><span class="lb-next">What would have convinced you it was true?</span></div>
 
-<div v-click><span class="lb-block">C. Control run</span><span><strong>A pack has to earn its cost.</strong> You measured what it adds over a plain prompt, in tokens and time, instead of assuming.</span><span class="lb-next">Each piece of evidence you add has a cost too: note it.</span></div>
+<div v-click><span class="lb-block">C. Control run</span><span><strong>The pack cost more than a plain prompt.</strong></span><span class="lb-next">What did you get for it?</span></div>
 
-<div v-click><span class="lb-block">D. Make it yours</span><span><strong>One change per run, checked in the session.</strong> A version per change, so you know which wording did what.</span><span class="lb-next">Block B uses the same loop, grouping changes only when each leaves its own trace.</span></div>
+<div v-click><span class="lb-block">D. Make it yours</span><span><strong>Some changes worked. Some didn't.</strong></span><span class="lb-next">How do you know which?</span></div>
 
-<div v-click><span class="lb-block">E. Run it twice</span><span><strong>One run proves little.</strong> The same pack made different plans, so a difference has to be bigger than the noise.</span><span class="lb-next">Block E runs your spec twice before you trust it.</span></div>
+<div v-click><span class="lb-block">E. Run it twice</span><span><strong>Same pack, same issue, different plans.</strong></span><span class="lb-next">How much of what you saw was luck?</span></div>
 
 </div>
 
-<div class="note" v-click>You can now watch an agent, doubt it, measure it and change it. This week you tell it what done means, and make it prove it got there.</div>
+<div class="note" v-click>This week's answer to all five: write down what done means, then make the agent prove it got there.</div>
 
 <!--
-~3:00. One click per block, the same order as last week. Read the bold line, then say why it was worth an hour of their week: each one is a habit, not a fact about the basic pack.
-The right-hand column is the bridge: nothing in week 2 is new for its own sake. It's what week 1 showed was missing.
-On A, make it concrete. Everyone asked their run "List every decision you made that the issue didn't specify." The answers fall into three kinds: where it goes (where the button sits, whether the postcard opens in the panel or over the page), what it says (the status text when copying works or fails, what a screen reader hears for the emoji line), and what it tests (which criteria got a test, which only a screenshot, which neither). Swap in real answers from people's NOTES.md section A, without names, if you can. None of it was written down first: that's the problem this week starts with.
+~3:00. One click per block. Read the left line, then ask the question and let it hang for a few seconds before you move on. Don't answer them all: take one or two answers from the room.
+Where each answer goes this week, if anyone asks:
+A: the decisions get written down first, in a spec. That's block A.
+B: every Met points to evidence anyone can check: a test, a log line, a video. Blocks B and C.
+C: proof costs tokens and time too, so block E measures it against own-pack-run-1.
+D: the same change loop, one change per run, grouping only changes that each leave their own trace. Block B.
+E: block E runs the spec twice before anyone trusts the numbers.
+On A, make it concrete. Everyone asked their run "List every decision you made that the issue didn't specify." The answers fall into three kinds: where it goes (where the button sits, whether the postcard opens in the panel or over the page), what it says (the status text when copying works or fails, what a screen reader hears for the emoji line), and what it tests (which criteria got a test, which only a screenshot, which neither). Swap in real answers from people's NOTES.md section A, without names, if you can.
 -->
 
 ---
