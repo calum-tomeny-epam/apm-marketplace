@@ -125,12 +125,12 @@ None of this is new: requirements before design is decades old. What's new is wh
 # A short history of specs
 
 <div class="spec-history">
-<div class="ev" v-click><span class="yr">1970</span><strong>Write it down first</strong><span>Royce describes requirements before design, and warns that one pass is risky</span><em>The issue exists before the code</em></div>
-<div class="ev" v-click><span class="yr">1998</span><strong>Numbered and verifiable</strong><span>IEEE 830: each requirement unambiguous, and verifiable</span><em>FR-1 to FR-5</em></div>
-<div class="ev" v-click><span class="yr">2001</span><strong>Who, what and why</strong><span>The user story: "As a…, I want…, so that…", and a conversation instead of a tome</span><em>"As an explorer, I want…"</em></div>
-<div class="ev" v-click><span class="yr">2002</span><strong>The test is the spec</strong><span>Test-driven development: one behaviour, one test, written before the code</span><em>A test for every criterion</em></div>
-<div class="ev" v-click><span class="yr">2006</span><strong>Given / When / Then</strong><span>Behaviour-driven development: examples a person and a tool can both read</span><em>Acceptance criteria 1 to 7</em></div>
-<div class="ev now" v-click><span class="yr">2025</span><strong>Specs for agents</strong><span>Spec Kit and others: the spec drives the agent, which must ask, not guess</span><em>[NEEDS CLARIFICATION]</em></div>
+<div class="ev" v-click><span class="yr">1970</span><strong>Write it down first</strong><span>Royce describes requirements before design, and warns that one pass is risky</span><em>The issue exists before the code</em><a class="src" href="https://web.archive.org/web/20161207193351/http://www-scf.usc.edu/~csci201/lectures/Lecture11/royce1970.pdf" target="_blank">Royce, WESCON 1970 ↗</a></div>
+<div class="ev" v-click><span class="yr">1998</span><strong>Numbered and verifiable</strong><span>IEEE 830: each requirement unambiguous, and verifiable</span><em>FR-1 to FR-5</em><a class="src" href="https://standards.ieee.org/ieee/830/1222/" target="_blank">IEEE Std 830-1998 ↗</a></div>
+<div class="ev" v-click><span class="yr">2001</span><strong>Who, what and why</strong><span>The user story: "As a…, I want…, so that…", and a conversation instead of a tome</span><em>"As an explorer, I want…"</em><a class="src" href="https://agilealliance.org/glossary/user-story-template/" target="_blank">Agile Alliance: the Connextra template ↗</a></div>
+<div class="ev" v-click><span class="yr">2002</span><strong>The test is the spec</strong><span>Test-driven development: one behaviour, one test, written before the code</span><em>A test for every criterion</em><a class="src" href="https://www.oreilly.com/library/view/test-driven-development/0321146530/" target="_blank">Beck, <i>TDD: By Example</i> ↗</a></div>
+<div class="ev" v-click><span class="yr">2006</span><strong>Given / When / Then</strong><span>Behaviour-driven development: examples a person and a tool can both read</span><em>Acceptance criteria 1 to 7</em><a class="src" href="https://dannorth.net/introducing-bdd/" target="_blank">North, "Introducing BDD" ↗</a></div>
+<div class="ev now" v-click><span class="yr">2025</span><strong>Specs for agents</strong><span>Spec Kit and others: the spec drives the agent, which must ask, not guess</span><em>[NEEDS CLARIFICATION]</em><a class="src" href="https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/" target="_blank">GitHub blog: Spec Kit ↗</a></div>
 </div>
 
 <div class="big-line mt-8" v-click>Every part of your starter issue has a date. What's new is the reader: an agent acts on every word, at once.</div>
@@ -142,6 +142,13 @@ None of this is new: requirements before design is decades old. What's new is wh
 2001: the "As a…, I want…, so that…" template comes from a team at Connextra, building on Extreme Programming's stories.
 2002 and 2006: Kent Beck's TDD book, then Dan North's behaviour-driven development, which gave us Given / When / Then.
 2025: GitHub's Spec Kit, with the NEEDS CLARIFICATION marker. A team would argue about a vague spec in a meeting. An agent builds it, fast, the way it guessed.
+Sources, one per column, linked on the slide:
+1970: Winston W. Royce, "Managing the Development of Large Software Systems", Proceedings of IEEE WESCON, August 1970.
+1998: IEEE Std 830-1998, Recommended Practice for Software Requirements Specifications (since superseded by ISO/IEC/IEEE 29148).
+2001: the role, feature and reason template, from Rachel Davies and her team at Connextra; Agile Alliance's glossary calls it the Connextra format.
+2002: Kent Beck, Test-Driven Development: By Example, Addison-Wesley, November 2002.
+2006: Dan North, "Introducing BDD", first published in Better Software magazine, March 2006.
+2025: GitHub blog, "Spec-driven development with AI: Get started with a new open source toolkit", September 2025.
 -->
 
 ---
