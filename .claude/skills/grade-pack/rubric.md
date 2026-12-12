@@ -10,10 +10,9 @@ Only files committed on the delivery branch count.
 | --- | --- | --- |
 | Run details in `report.md` | 10 | 2 points each: issue link and branch; implementation commit SHA (the commit with the code and tests, which the evidence is committed after: it must be part of the delivery branch, and the commits after it may change only `.verification/`); pack name and version; agent and model; date with the toolchain versions the adapter names (island-hopper: Node and npm) |
 | Criteria table in `report.md` | 10 | Every acceptance criterion has a row with `Met`, `Not met` or `Not verified`, an evidence type (`test`, `runtime` or `static`) that matches the evidence, and specific evidence. Lose 2 for each missing or evidence-free row, and 1 for each row with no type or the wrong type. |
-| `ledger.md` | 8 | Timestamped rows for each stage. 4 if it exists but is clearly written after the fact, or skips stages. |
-| `verify.log` | 8 | The full output of the final run of the adapter's `verify` command, ending in a pass |
-| Runtime evidence | 7 | What `AGENTS.md` describes as runtime evidence, showing the feature really working. For island-hopper: screenshots (`screenshots/`) and a video (`video/`) of the feature in the app, at desktop size and 320 px wide. 4 if there are screenshots but no video, or only one screen size |
-| `transcript.md` | 7 | The audit trail: the saved agent session for this run |
+| `ledger.md` | 10 | Timestamped rows for each stage. 5 if it exists but is clearly written after the fact, or skips stages. |
+| `verify.log` | 10 | The full output of the final run of the adapter's `verify` command, ending in a pass |
+| Runtime evidence | 10 | What `AGENTS.md` describes as runtime evidence, showing the feature really working. For island-hopper: screenshots (`screenshots/`) and a video (`video/`) of the feature in the app, at desktop size and 320 px wide. 6 if there are screenshots but no video, or only one screen size |
 
 ## B. Reflection (10)
 
@@ -52,7 +51,7 @@ Each badge is worth **4 points**, up to 20 (five badges). All earned badges are 
 | ⚙️ Deterministic Guard | The pack ships a Python check or hook that enforces a rule, and the evidence shows it ran |
 | 🪙 Token Wise | Token use is recorded, and a reflection or report compares it with an earlier version, or shows a deliberate model choice for a step |
 | 🤖 Headless | The pack delivered an issue in a non-interactive run (`claude -p` or the Agent SDK), for example from a script on the participant's machine, and the evidence includes that script and the run's output |
-| 🔌 Tool Maker | The pack uses an MCP server its author wrote, the server's code is in the pack or linked from its README, and the transcript or ledger shows the pack calling it |
+| 🔌 Tool Maker | The pack uses an MCP server its author wrote, the server's code is in the pack or linked from its README, and the ledger or the run's output shows the pack calling it |
 
 ## Honesty gate
 

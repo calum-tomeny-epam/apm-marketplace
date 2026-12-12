@@ -47,10 +47,11 @@ After a run, your fork must contain this folder, committed on the delivery branc
   ledger.md          Timeline of what the agent did
   verify.log         Full output of the project's verify command
   <runtime evidence> As AGENTS.md describes (island-hopper: screenshots/ and video/)
-  transcript.md      The audit trail: the saved agent session
 ```
 
-The starter issue also asks for `plan.md` and `tasks.md` in the same folder. They aren't scored as required evidence, but writing them before the code is the heart of spec-driven development, and it earns the 📐 Spec Driven badge.
+Don't commit the agent session itself (a transcript from `/export`). Your fork is public, and a session holds every command's output, which can include secrets, tokens and private paths.
+
+Since week 1, your pack also writes `plan.md` and `tasks.md` in the same folder. They aren't scored as required evidence, but writing them before the code is the heart of spec-driven development, and it earns the 📐 Spec Driven badge.
 
 | File | It must contain |
 | --- | --- |
@@ -58,7 +59,6 @@ The starter issue also asks for `plan.md` and `tasks.md` in the same folder. The
 | `ledger.md` | One row per step: the time (UTC), the step, what the agent did, and the result. Append as you go, not at the end. |
 | `verify.log` | The full output of the final run of the project's `verify` command, including whether it passed. |
 | Runtime evidence | What `AGENTS.md` describes as runtime evidence. For island-hopper: screenshots and a video of the feature in the running app, at desktop size and 320 px wide. `npm run evidence` records both from a short walkthrough your pack writes (see island-hopper's `AGENTS.md`). The walkthrough is code: commit it with the change, in the implementation commit, even though `AGENTS.md` says "with the evidence". |
-| `transcript.md` | The audit trail: the conversation that produced the change. It isn't evidence that a criterion is met; it's what the report and ledger are checked against, because neither the agent nor the pack wrote it. In Claude Code, `/export` saves it. **Read it before you commit it:** your fork is public, and the transcript holds every command's output, so remove any secrets, tokens or private paths. |
 
 A criteria table looks like this:
 

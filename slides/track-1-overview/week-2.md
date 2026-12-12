@@ -445,26 +445,26 @@ If it starts suggesting how to build the feature, it's doing the pack's job. Fix
 <div class="pf-steps">
 
 <div class="label">Every pack, on any project</div>
-<div class="pf-step"><span class="pf-n">📄</span><div><strong><code>report.md</code></strong> Run details, then one row per criterion: result, evidence type, evidence</div></div>
-<div class="pf-step"><span class="pf-n">🕒</span><div><strong><code>ledger.md</code></strong> What happened and when, written as it goes: the pack's memory between sessions</div></div>
-<div class="pf-step"><span class="pf-n">✅</span><div><strong><code>verify.log</code></strong> The full output of the project's <code>verify</code></div></div>
-<div class="pf-step"><span class="pf-n">📐</span><div><strong><code>plan.md</code>, <code>tasks.md</code></strong> Written before any code, as in week 1</div></div>
-<div class="pf-step uses"><span class="pf-n">🎬</span><div><strong>Runtime evidence</strong> The feature in the running app, made the way the project's <code>AGENTS.md</code> says</div><span class="pf-tag">now required</span></div>
-<div class="pf-step uses"><span class="pf-n">💬</span><div><strong><code>transcript.md</code></strong> The audit trail: the session itself, to check the report and ledger against</div><span class="pf-tag">new this week</span></div>
+<div class="pf-step"><span class="pf-n">📐</span><div><strong><code>plan.md</code>, <code>tasks.md</code></strong> Written before any code</div><span class="pf-when">week 1</span></div>
+<div class="pf-step"><span class="pf-n">✅</span><div><strong><code>verify.log</code></strong> The full output of the project's <code>verify</code></div><span class="pf-when">week 1</span></div>
+<div class="pf-step"><span class="pf-n">📄</span><div><strong><code>report.md</code></strong> One row per criterion, now with an evidence type, and run details first</div><span class="pf-when">week 1</span></div>
+<div class="pf-step"><span class="pf-n">🎬</span><div><strong>Meaningful runtime evidence</strong> Screenshots and video, now slow enough to follow, with captions you can read. A voiceover for extra points</div><span class="pf-when">week 1</span></div>
+<div class="pf-step"><span class="pf-n">🕒</span><div><strong><code>ledger.md</code></strong> What happened and when, written as it goes: the pack's memory between sessions</div><span class="pf-when new">week 2</span></div>
+<div class="small">Not the session itself. Your fork is public, and a transcript holds every command's output.</div>
 
 </div>
 <div class="pf-side">
 
 <div class="pf-card">
 <div class="pf-title">How island-hopper's <code>AGENTS.md</code> says to make each kind</div>
-<div class="pf-row"><strong>test</strong> Fails when the behaviour breaks. Tests in <code>tests/</code>, cited by the report</div>
-<div class="pf-row"><strong>runtime</strong> Screenshots and a paced video, desktop and 320 px, from <code>npm run evidence</code></div>
+<div class="pf-row"><strong>test</strong> Vitest and Playwright tests in <code>tests/unit</code>, <code>component</code> and <code>e2e</code>, cited by the report</div>
+<div class="pf-row"><strong>runtime</strong> Screenshots and a video, desktop and 320 px, from <code>npm run evidence</code></div>
 <div class="pf-row"><strong>static</strong> Lint and type checks, in <code>verify.log</code></div>
 </div>
 
 <div class="pf-card out">
 <div class="pf-title">All of it, in git</div>
-<div class="pf-row"><strong>Two commits</strong> The code, tests and walkthrough, then the evidence. After the code's SHA, only <code>.verification/</code> may change</div>
+<div class="pf-row"><strong>Code, then evidence</strong> The code, tests and walkthrough first. After that commit's SHA, only <code>.verification/</code> may change</div>
 <div class="pf-row"><strong>Checked in git</strong> The pack checks what <code>git ls-tree</code> lists, not what's on disk</div>
 </div>
 
@@ -472,13 +472,15 @@ If it starts suggesting how to build the feature, it's doing the pack's job. Fix
 </div>
 
 <!--
-~3:00. Two layers. The left is the contract: what every pack leaves on any project, from the Required section of Improving your pack. The right is island-hopper's AGENTS.md: how to make each kind of evidence in this repository. On another project, the left stays the same and the right changes.
-The tests are evidence too, the strongest kind, but they live in the code, not in .verification/: the report points at them.
+~3:00. Two layers. The left is the contract: what every pack leaves on any project, the curriculum's list for this week. The right is island-hopper's AGENTS.md: how to make each kind of evidence in this repository. On another project, the left stays the same and the right changes.
+The tags say when each item arrived. Plan, tasks, verify.log, the report and the runtime evidence are week 1's; the report now gets run details and a type on every row. The ledger is the new requirement this week: some week 1 runs left one, but written at the end, and nothing checked it. Improving your pack's Required section has everything but plan and tasks: they come from the course, not the project, and earn the 📐 Spec Driven badge.
+Week 1's screenshots and videos are already there, made by npm run evidence the way AGENTS.md says. The problem is the videos: they run as fast as the browser goes, so captions vanish within a few frames and nobody can follow them. This week they become evidence someone can use: block C paces the recorder on your fork's main ("Videos a person can follow", two slides on), and a voiceover that walks through the criteria earns 🎙️ Narrated.
+The tests are evidence too, the strongest kind, because a good test fails when the behaviour breaks. They live in the code, not in .verification/: the report points at them. tests/evidence/ holds walkthroughs, which AGENTS.md says aren't tests.
 The walkthrough (tests/evidence/issue-<s>.spec.ts) goes in the implementation commit. island-hopper's AGENTS.md says to commit it "with the evidence", but only .verification/ may change after the implementation commit, so the course's rule wins: put it in your pack.
 A video doesn't replace a test. It shows one run, one path. It can't show what you can't see: "Postcard copied." on screen doesn't prove what's on the clipboard. A row with only a video says why no test can do the job.
-The transcript is the odd one out: it's not evidence that a criterion is met. It's the audit trail, the one record neither the agent nor the pack wrote, so it shows what was really run, where you stepped in, and whether the pack asked or guessed. Required once, for block E's first run.
+No transcript: the session holds every command's output, which can include tokens and private paths, and forks are public. The ledger says what the pack did, and the report says how many times you stepped in.
 The ledger is also the pack's memory. Next week another spec's author may answer a day later, when the session is long gone: a new session reads the ledger and carries on from the last finished step. Block D teaches the pack to write "waiting" and stop. Never delete a row: a run that didn't count stays, marked with why.
-Two commits: a file can't contain the SHA of the commit it's in, so the report names the commit before it. After that, only evidence may change, and the grader checks with git diff --stat <sha>..HEAD. git ls-tree lists everything committed in the folder, not just what the last commit changed, so it catches a missing file and a .gitignore rule silently dropping one.
+Code, then evidence: a file can't contain the SHA of the commit it's in, so the report names the implementation commit, and the evidence is committed after it. After the implementation commit, only evidence may change, and the grader checks with git diff --stat <sha>..HEAD. git ls-tree lists everything committed in the folder, not just what the last commit changed, so it catches a missing file and a .gitignore rule silently dropping one.
 -->
 
 ---
@@ -624,7 +626,7 @@ Ask: why not let the agent just write the reflection from memory? Because its cl
 
 <div v-click><span class="t">45 min</span><div><strong>D · Wait for an answer</strong> Stop at a question, carry on in a new session</div></div>
 
-<div v-click><span class="t">1 h</span><div><strong>E · Baseline runs</strong> Your spec twice, the first with its transcript</div><span class="push-tag">📤 <code>issue-&lt;s&gt;</code></span></div>
+<div v-click><span class="t">1 h</span><div><strong>E · Baseline runs</strong> Your spec twice, for your week 3 numbers</div><span class="push-tag">📤 <code>issue-&lt;s&gt;</code></span></div>
 
 <div v-click><span class="t">45 min</span><div><strong>F · Ship</strong> Fix your spec, then Reflection, pull request, baseline grade</div><span class="push-tag">📤 PR · issues</span></div>
 
@@ -701,7 +703,7 @@ Your spec fixed and ready to swap. The check, then your baseline grade.
 <div class="item">☐ Every criterion has a result, a type and evidence</div>
 <div class="item">☐ No <code>Met</code> without evidence</div>
 <div class="item">☐ Only <code>.verification/</code> changed after the implementation commit</div>
-<div class="item">☐ Every item committed in <code>.verification/issue-&lt;s&gt;/</code>, with <code>transcript.md</code></div>
+<div class="item">☐ Every item committed in <code>.verification/issue-&lt;s&gt;/</code></div>
 <div class="item">☐ Your fork's <code>main</code> records videos you can follow</div>
 <div class="item">☐ Two runs' tokens, time and interventions: your week 3 baseline</div>
 </div>
@@ -734,7 +736,7 @@ Your spec fixed and ready to swap. The check, then your baseline grade.
 
 <div class="tool-card"><div class="tool-ic">1️⃣</div><strong>One trace per change</strong><span>Group changes only if you can check each one by itself. A change-log row for each.</span></div>
 
-<div class="tool-card"><div class="tool-ic">🔍</div><strong>Read your transcript</strong><span>Before you commit it. Your fork is public.</span></div>
+<div class="tool-card"><div class="tool-ic">🔍</div><strong>Your fork is public</strong><span>Check the evidence for tokens and private paths before you push.</span></div>
 
 <div class="tool-card"><div class="tool-ic">🧹</div><strong>Specs outside the folder</strong><span>An untracked file in island-hopper stops the clean-tree check.</span></div>
 
@@ -743,7 +745,7 @@ Your spec fixed and ready to swap. The check, then your baseline grade.
 </div>
 
 <!--
-~0:30. The two most likely snags: a spec that's too big, and a transcript committed without reading it.
+~0:30. The two most likely snags: a spec that's too big, and evidence pushed without reading it.
 -->
 
 ---

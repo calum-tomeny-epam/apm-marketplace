@@ -694,6 +694,17 @@
   white-space: nowrap;
 }
 .pf-tag::after { content: " →"; }
+.pf-when {
+  flex: none;
+  font-size: 0.7rem;
+  font-weight: 700;
+  white-space: nowrap;
+  border-radius: 999px;
+  padding: 0.05rem 0.5rem;
+  color: var(--muted);
+  background: #eef3f6;
+}
+.pf-when.new { color: #ffffff; background: var(--rust); }
 .pf-side { display: flex; flex-direction: column; gap: 0.7rem; }
 .pf-card {
   background: var(--sand);
