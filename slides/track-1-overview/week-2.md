@@ -679,7 +679,7 @@ Your spec fixed and ready to swap. The check, then your baseline grade.
 | Your spec, `Spec: <feature>`, fixed from what your runs showed | An issue in your own fork | A, F |
 | Your fix to the evidence recorder | island-hopper `main` | C |
 | `issue-<s>`: your first baseline run of your spec, with every item in `.verification/issue-<s>/` | island-hopper | E |
-| Your pack at `0.2.x`, `NOTES.md`, and its pull request open | apm-marketplace `main` | B–F |
+| Your pack at `0.2.x`, with `/grill-spec` and `NOTES.md`, and its pull request open | apm-marketplace `main` | A–F |
 | Your Reflection issue | apm-marketplace | F |
 
 <div class="note">By <strong>4pm Friday</strong>: the check reads only what's pushed or posted. Your pack names its own branches this week: push them as they are.</div>
