@@ -34,9 +34,9 @@ selectable: true
 
 <div v-click><span class="t">6 min</span><div><strong>Looking back</strong> What week 1 taught you, why it matters, and what Friday's check found</div></div>
 
-<div v-click><span class="t">8 min</span><div><strong>Spec-driven development</strong> What it is, why it matters with agents, and where Spec Kit fits</div></div>
+<div v-click><span class="t">9 min</span><div><strong>Spec-driven development</strong> What it is, why it matters with agents, and where Spec Kit fits</div></div>
 
-<div v-click><span class="t">8 min</span><div><strong>Your spec</strong> Write the issue your pack delivers this week, and that someone else gets next week</div></div>
+<div v-click><span class="t">7 min</span><div><strong>Your spec</strong> Write the issue your pack delivers this week, and that someone else gets next week</div></div>
 
 <div v-click><span class="t">20 min</span><div><strong>Proving it</strong> Claims and evidence, three demos, and a Reflection at the end of each run</div></div>
 
@@ -213,7 +213,7 @@ None of this is new: requirements before design is decades old. What's new is wh
 <div class="note" v-click="7">Fifty-five years of ideas, in one issue. What's new is the reader: an agent acts on every word, at once.</div>
 
 <!--
-~1:30. Not a history lesson, and don't read the columns out: the detail is there for anyone reading the deck later. The right-hand side is starter issue #1, cut down. Each click adds an idea on the left, with an arrow to the part of the issue it shaped, and lights that part up. Pick one or two stories to tell:
+~2:30. Not a history lesson, and don't read the columns out: the detail is there for anyone reading the deck later. The right-hand side is starter issue #1, cut down. Each click adds an idea on the left, with an arrow to the part of the issue it shaped, and lights that part up. Pick one or two stories to tell:
 1970: Royce's paper is remembered as "waterfall", but he warned against exactly that: one pass, with testing at the end, finds the problems when they're most expensive. His fix was feedback loops and a prototype first. What lasted is writing the requirements down before building.
 1998: IEEE 830's list of what a good requirement is. Verifiable is the one this course cares about.
 2001: the card, conversation, confirmation idea is Ron Jeffries'. The story is a reminder to talk, not the whole spec: that's why the starter issue has requirements and criteria as well.
@@ -257,7 +257,7 @@ Sources, one per column, linked on the slide:
 <div class="sk-map">
 <div class="sk-head"><span>Spec Kit step</span><span>What it writes</span><span>Yours</span></div>
 <div v-click><span class="sk-step">constitution</span><span>The project's standing rules</span><span>island-hopper's <code>AGENTS.md</code></span></div>
-<div v-click><span class="sk-step">specify</span><span>What to build and why: <code>spec.md</code></span><span>The starter issue, then your spec</span></div>
+<div v-click><span class="sk-step">specify</span><span>What and why, never how: <code>spec.md</code></span><span>The starter issue, then your spec</span></div>
 <div v-click><span class="sk-step">clarify</span><span>Questions about the spec</span><span><code>/grill-spec</code>, this week: it reads the code too</span></div>
 <div v-click><span class="sk-step">plan</span><span>How: <code>plan.md</code></span><span><code>plan.md</code>, since week 1</span></div>
 <div v-click><span class="sk-step">tasks</span><span>A checklist: <code>tasks.md</code></span><span><code>tasks.md</code>, since week 1</span></div>
@@ -274,42 +274,6 @@ The last row is the bridge to the rest of today. Spec Kit asks for testable crit
 Clarify: Spec Kit's version asks up to five questions about the spec alone. Your /grill-spec reads the code too, so it finds the gaps between what the spec says and what's already there.
 Why not install it: its commands take an issue to working code. That's a delivery pack, and building your own is the course. Installed together, you'd no longer know whose workflow was running.
 Check the current command names against github.com/github/spec-kit before presenting: they change often.
--->
-
----
-
-# The shape of a spec
-
-<div class="grid grid-cols-[1fr_1.2fr] gap-8">
-<div>
-
-<div class="label">Your starter issue is the template</div>
-
-It says **what** and **why**, never **how**. Your spec has the same parts, smaller.
-
-<div class="postcard">
-<div class="pc-head">Greetings from Cyprus!</div>
-<div>Nicosia → Troodos → Paphos</div>
-<div>🏙️⛰️🏛️</div>
-<div class="pc-sign">3 stops, 0 regrets.</div>
-</div>
-
-</div>
-<div class="spec-parts">
-
-<div v-click><strong>Why, and one user story</strong> "As an explorer, I want…, so that…"</div>
-<div v-click><strong>An example</strong> The exact result, for one real input.</div>
-<div v-click><strong>Functional requirements</strong> FR-1, FR-2…: what the app must do.</div>
-<div v-click><strong>Acceptance criteria</strong> <em>Given / When / Then</em>. Each one a test waiting to be written.</div>
-<div v-click><strong>Edge cases and out of scope</strong> What's tricky, and what isn't wanted.</div>
-<div v-click class="flag"><strong>[NEEDS CLARIFICATION]</strong> One real question, asked, not guessed.</div>
-
-</div>
-</div>
-
-<!--
-~1:30. Open your starter issue next to this slide if you can. Every part on the right is in it. The issue also has non-functional requirements, a key entity and assumptions; your spec can skip those.
-If you can't see how someone would prove a criterion, rewrite it until you can.
 -->
 
 ---
@@ -357,7 +321,7 @@ If asked: naming the proof isn't part of Spec Kit, whose template asks only for 
 
 <div class="stages">
 
-<div class="stage now" v-click><span class="sn">A</span><div><strong>Write it</strong> A small island-hopper feature in the starter issue's shape: one screen, three to five criteria, an evidence type for each, and one <code>[NEEDS CLARIFICATION]</code>. Grill it with your own <code>/grill-spec</code> skill, then post it as an issue in your own fork.</div></div>
+<div class="stage now" v-click><span class="sn">A</span><div><strong>Write it</strong> A small island-hopper feature, with the starter issue's parts but smaller: one screen, three to five criteria, an evidence type for each, and one <code>[NEEDS CLARIFICATION]</code>. Grill it with your own <code>/grill-spec</code> skill, then post it as an issue in your own fork.</div></div>
 
 <div class="stage now" v-click><span class="sn">B–E</span><div><strong>Your pack delivers it, all week</strong> Every run this week is on your spec, not the postcard: the first issue your pack hasn't been tuned on.</div></div>
 
@@ -370,7 +334,8 @@ If asked: naming the proof isn't part of Spec Kit, whose template asks only for 
 <div class="note" v-click>Write it for a stranger. Next week, someone who's never talked to you builds from it, and you check their proof against your criteria.</div>
 
 <!--
-~2:00. This week you're the author and the deliverer, so you'll see your own spec's gaps from both sides: your pack's questions show you where it's unclear. Fix those by Friday.
+~2:30. Your spec says what and why, never how: no file names, no components, no "use a modal". Same parts as the starter issue, smaller; skip its non-functional requirements, key entity and assumptions. Open the starter issue next to this slide if you can.
+This week you're the author and the deliverer, so you'll see your own spec's gaps from both sides: your pack's questions show you where it's unclear. Fix those by Friday.
 Size matters: smaller than the postcard. A spec that's too big hurts you this week and someone else next week.
 Next week's swap is a chain, not pairs: nobody delivers the spec of the person delivering theirs.
 -->
