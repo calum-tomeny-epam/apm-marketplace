@@ -276,10 +276,11 @@ If you can't see how someone would prove a criterion, rewrite it until you can.
 </div>
 </div>
 
-<div class="note" v-click>In your spec, write the evidence type next to each criterion. If you can't name one, the criterion isn't finished.</div>
+<div class="note" v-click>Spec Kit asks for testable criteria. We go one step further and name the proof, as systems engineers have done for decades: write the evidence type next to each criterion. If you can't name one, the criterion isn't finished.</div>
 
 <!--
 ~1:30. This is the bridge between the two halves of the session. A criterion is a claim waiting for proof. The evidence types come from AGENTS.md: test, runtime and static.
+If asked: naming the proof isn't part of Spec Kit, whose template asks only for testable, measurable criteria and leaves the proof to the plan. It's borrowed from systems engineering, where each requirement gets a verification method (inspection, analysis, demonstration or test) in a verification matrix, as in NASA's practice and ISO/IEC/IEEE 29148. Roughly: test is test, runtime is demonstration, static is inspection or analysis. We add it because the agent writes both the code and the evidence, so the spec has to say up front what proof counts.
 -->
 
 ---
