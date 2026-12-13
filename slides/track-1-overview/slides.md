@@ -186,9 +186,9 @@ An automated check of your forks against the week's checkpoint, then feedback on
 | Week | Checked on Friday |
 | --- | --- |
 | 🏝️ 1 | Your own pack has delivered your issue |
-| 📜 2 | Typed evidence for every criterion · **baseline grade** |
+| 📜 2 | Typed evidence for every criterion · **baseline run** |
 | 🛡️ 3 | Before/after numbers, eval results, the mystery issue |
-| 🎉 4 | **Final grade** and your demo |
+| 🎉 4 | **Your grade** and your demo |
 
 </div>
 <div class="checks">

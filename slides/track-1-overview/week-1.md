@@ -611,7 +611,7 @@ An automated check of your forks, then <strong>feedback</strong> on anything to 
 </div>
 
 <!--
-~2:00. This is what Friday's 4pm check looks for. The left column is your pack, and the automated check reads it from your forks. The right is you: it can't see that, so check yourself, and bring anything shaky to Wednesday. Nobody is graded this week: the first grade is a baseline at the end of week 2.
+~2:00. This is what Friday's 4pm check looks for. The left column is your pack, and the automated check reads it from your forks. The right is you: it can't see that, so check yourself, and bring anything shaky to Wednesday. Nobody is graded until week 4.
 -->
 
 ---

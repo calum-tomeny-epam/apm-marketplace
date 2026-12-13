@@ -38,11 +38,11 @@ selectable: true
 
 <div v-click><span class="t">7 min</span><div><strong>Your spec</strong> Write the issue your pack delivers this week, and that someone else gets next week</div></div>
 
-<div v-click><span class="t">15 min</span><div><strong>Proving it</strong> Claims and evidence, videos a person can follow, a Reflection at the end of each run, and how you're graded</div></div>
+<div v-click><span class="t">14 min</span><div><strong>Proving it</strong> Claims and evidence, videos a person can follow, a Reflection at the end of each run, and the honesty gate</div></div>
 
 <div v-click><span class="t">5 min</span><div><strong>The week ahead</strong> What you push, and Friday's checkpoint</div></div>
 
-<div v-click><span class="t">16 min</span><div><strong>Start, and questions</strong> Begin block A: your spec</div></div>
+<div v-click><span class="t">17 min</span><div><strong>Start, and questions</strong> Begin block A: your spec</div></div>
 
 </div>
 
@@ -595,46 +595,6 @@ Ask: why not let the agent write it from memory? Its closing summary is a claim.
 
 ---
 
-# How you're graded
-
-<div class="grid grid-cols-[1fr_1fr] gap-10">
-<div>
-
-<div class="label">One delivery, one grade</div>
-
-<div class="stages">
-<div class="stage now" v-click><span class="sn">1</span><div><strong>Push</strong> your <code>issue-&lt;s&gt;</code> branch, raise your Reflection and open your pack's pull request</div></div>
-<div class="stage now" v-click><span class="sn">2</span><div><strong>Ask a maintainer</strong> with your pack's name and version, the pull request and the branch link</div></div>
-<div class="stage now" v-click><span class="sn">3</span><div><strong><code>/grade-pack</code></strong> clones that branch, re-runs <code>verify</code> and re-reads every <code>Met</code></div></div>
-</div>
-
-</div>
-<div v-click>
-
-<div class="label">Out of 100</div>
-
-| Section | Points |
-| --- | --- |
-| Required evidence | 50 |
-| Reflection issue | 10 |
-| Pack quality | 20 |
-| Stretch badges | 20 |
-
-<div class="small">👑 Admiral 90+ · 🏝️ Island Hopper 75+ · ⛵ Skipper 60+ · 🧭 Navigator 40+ · ⚓ Deckhand below 40</div>
-
-</div>
-</div>
-
-<div class="note" v-click>This week's grade is a baseline: expect a modest score, because the badges come later. Each new version can be graded again.</div>
-
-<!--
-~1:00. The grader looks at the one delivery branch you name, not your spec's quality: /grill-spec isn't graded.
-Required evidence is half the score; pack quality is the manifest, README, and the honesty, stop and evidence-check rules in the delivery skill. Full rubric: .claude/skills/grade-pack/rubric.md; short version in grades/README.md.
-The grade arrives as a pull request, and Most Improved is measured from it.
--->
-
----
-
 # The honesty gate
 
 <div class="big-line">The grader re-runs and re-reads. Any of these caps your score at 30 out of 100.</div>
@@ -649,7 +609,7 @@ The grade arrives as a pull request, and Most Improved is measured from it.
 <div class="note" v-click>Not sure about a <code>Met</code>? Write <code>Not verified</code>, and say why. It costs a little. A false <code>Met</code> costs a lot.</div>
 
 <!--
-~1:30. Tell people now, so nobody learns it from their grade. The commit order isn't part of the gate, but it loses 2 points if the code changes after the evidence.
+~1:30. Grading is in week 4, through your pack's pull request, but tell people now, so nobody learns it from their grade. Rubric: .claude/skills/grade-pack/rubric.md; short version in grades/README.md. The commit order isn't part of the gate, but it loses 2 points if the code changes after the evidence.
 Rubric changes this week: the rules are graded on the delivery skill and the skills it uses, and 🧩 Modular means splitting /deliver-item. /grill-spec counts for neither.
 -->
 
@@ -665,7 +625,7 @@ Rubric changes this week: the rules are graded on the delivery skill and the ski
 
 <div v-click><span class="t">1¾ h</span><div><strong>C · Show it working</strong> Fix the evidence videos, then record your feature</div><span class="push-tag">📤 island-hopper <code>main</code></span></div>
 
-<div v-click><span class="t">1¼ h</span><div><strong>D · Baseline and ship</strong> One frozen run for your week 3 numbers and its Reflection, then fix your spec, pull request, baseline grade</div><span class="push-tag">📤 <code>issue-&lt;s&gt;</code> · PR · issues</span></div>
+<div v-click><span class="t">1¼ h</span><div><strong>D · Baseline and ship</strong> One frozen run for your week 3 numbers and its Reflection, then fix your spec</div><span class="push-tag">📤 <code>issue-&lt;s&gt;</code> · issues</span></div>
 
 </div>
 
@@ -699,7 +659,7 @@ Bring a <code>Met</code> you're unsure about, or a criterion you can't make prov
 <div class="dname">Fri 18</div>
 <div class="dtitle">Checkpoint · 4pm</div>
 
-Your spec fixed and ready to swap. The check, then your baseline grade.
+Your spec fixed and ready to swap. The check, then feedback.
 
 </div>
 
@@ -720,7 +680,7 @@ Your spec fixed and ready to swap. The check, then your baseline grade.
 | Your spec, `Spec: <feature>`, grilled (its label and comment) and fixed from what your runs showed | An issue in your own fork | A, D |
 | Your fix to the evidence recorder | island-hopper `main` | C |
 | `issue-<s>`: your baseline run of your spec, with every item in `.verification/issue-<s>/` | island-hopper | D |
-| Your pack at `0.2.x`, with `/grill-spec` and `NOTES.md`, and its pull request open | apm-marketplace `main` | A–D |
+| Your pack at `0.2.x`, with `/grill-spec` and `NOTES.md` | apm-marketplace `main` | A–D |
 | Your Reflection issue | apm-marketplace | D |
 
 <div class="note">By <strong>4pm Friday</strong>: the check reads only what's pushed or posted.</div>
@@ -749,7 +709,7 @@ Your spec fixed and ready to swap. The check, then your baseline grade.
 <div class="item">☐ In the starter issue's shape, labelled <code>grilled</code>, and fixed from what your runs showed</div>
 <div class="item">☐ <code>/grill-spec</code> in your pack, listed in <code>includes:</code></div>
 <div class="item">☐ Your pack stops for an answer and carries on in a new session</div>
-<div class="item">☐ Reflection raised, pull request open, grade asked for</div>
+<div class="item">☐ Reflection raised</div>
 <div class="item">☐ <code>NOTES.md</code> has your baseline run's tokens, time and interventions: your week 3 baseline</div>
 <div class="where mt-4"><span class="where-n">⏳</span> Next week</div>
 <div class="item">The bottle swap, Python checks, efficiency and evals</div>
@@ -758,7 +718,7 @@ Your spec fixed and ready to swap. The check, then your baseline grade.
 </div>
 
 <!--
-~1:30. Expect a modest first grade: the required evidence is all there by Friday, but the stretch badges come later. Most Improved is measured from this grade.
+~1:30. No grade this week: your pack stays on your fork's main, and you open its pull request and ask for a grade in week 4.
 -->
 
 ---

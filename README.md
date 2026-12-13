@@ -162,7 +162,7 @@ Your pack drafts it, shows you the text, and creates it with `gh issue create` w
 
 Open **one** pull request from your fork's `main` into this repository's `main`. It changes **only your pack folder**. CI checks that every pack installs and provides `/deliver-item`.
 
-Open it as soon as your pack has had one real run (week 2 in the [curriculum](docs/curriculum.md)), and keep it open for the rest of the course. Each new version you push to your fork's `main` updates the same pull request, and CI runs again. When you push a new version, update the version in the pull request description too. During the course, others install your pack from your fork (step 3).
+Open it in week 4 of the [curriculum](docs/curriculum.md), when you ask for your grade. Until then, keep your pack on your fork's `main`. Each new version you push there after that updates the same pull request, and CI runs again. When you push a new version, update the version in the pull request description too. During the course, others install your pack from your fork (step 3).
 
 At the end of the course, maintainers merge the pull requests and add every finished pack to the marketplace in one go. After that, anyone can install it by name:
 
