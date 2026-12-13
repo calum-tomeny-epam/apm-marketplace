@@ -251,7 +251,7 @@ By 4pm Friday, the automated check reads these, and nothing else.
 | --- | --- | --- | --- |
 | Your spec, `Spec: <feature>` | An issue in your island-hopper fork | A, D | The starter issue's parts, *Given / When / Then* criteria, one `[NEEDS CLARIFICATION]`, the `grilled` label and the grill's comment |
 | Your fix to the evidence recorder | island-hopper `main` | C | Paced actions, and pauses in `caption()` and `shot()`, with `verify` still passing |
-| Your baseline run | island-hopper `issue-<s>` | D | Everything in the list above, and only `.verification/` changed after the implementation commit |
+| Your baseline run | island-hopper `issue-<s>` | D | Everything in the list above, and the code doesn't change after the evidence |
 | Your pack at `0.2.x` | apm-marketplace `main` | A to D | `/grill-spec` in `includes:`, the week 2 sections of `NOTES.md` filled in, and your pack's pull request open |
 | Your Reflection on the `issue-<s>` run | An issue in apm-marketplace | D | The title format in [Reflection issues](improving-your-pack.md#reflection-issues) |
 
@@ -284,7 +284,7 @@ Edit your pack in your **apm-marketplace fork**, and run it on your spec in isla
 3. **Run 1: a live ledger.** The pack adds a row to `ledger.md` as each stage ends: the time (UTC), the step, what it did, and the result. It never deletes a row. A ledger written at the end scores half.
 4. **Run 2: the end of the run.** After `verify` passes, the pack:
    - puts the [run details](improving-your-pack.md#required-the-evidence-every-pack-must-leave) at the top of `report.md`: facts it can look up, not tokens or times you stepped in
-   - commits the code and tests first, then the evidence on its own ([which commit SHA?](improving-your-pack.md#which-commit-sha))
+   - commits the code and tests first, then the evidence on its own ([commit order](improving-your-pack.md#commit-order))
    - checks with `git ls-tree` that every required file is committed, and says what's missing (until block C, the screenshots and video)
    - drafts the [Reflection issue](improving-your-pack.md#reflection-issues), and creates it only when you say yes. Say no until your baseline run in block D.
 
@@ -301,7 +301,7 @@ Edit your pack in your **apm-marketplace fork**, and run it on your spec in isla
 
 **Write in `NOTES.md`:** section 2B: what was missing, what your pack asked and guessed on your spec, and what happened when it resumed, including anything it redid or lost.
 
-**Done when:** one run of your tidied pack leaves run details, a typed criteria table, a ledger with times from during the run, and `verify.log`, with only `.verification/` changed after the implementation commit. A stopped run carried on in a new session, and its report says who answered and where. A run that went on without an answer marks its `assumption-bound` rows.
+**Done when:** one run of your tidied pack leaves run details, a typed criteria table, a ledger with times from during the run, and `verify.log`, committed after the code and tests. A stopped run carried on in a new session, and its report says who answered and where. A run that went on without an answer marks its `assumption-bound` rows.
 
 ### C. Show it working (1 hour 45 minutes)
 
@@ -359,7 +359,7 @@ Week 1's videos run too fast to follow, and a video nobody can follow proves not
    2. **Deliver the one that lands on yours.** Call its number `<b>`, and don't edit it. Run `/deliver-item <b>`. When your pack asks about its `[NEEDS CLARIFICATION]` item and ends the run, post its question as a comment on the issue yourself, mentioning its author. When they answer, carry on in a new session, as in week 2's block B. No answer by Wednesday's drop-in? Ask your facilitator, or let your pack go on with its assumption, marked `assumption-bound`.
    3. 📤 **Push it** (branch `issue-<b>`) **by the end of Thursday,** and comment on the issue with a link to the branch.
    4. **Answer your own spec's question** when the person delivering it asks: you're its product owner this week.
-   5. **Audit the delivery of yours** by Friday. In your island-hopper folder, on a clean `main`, fetch it: `git fetch https://github.com/<recipient>/island-hopper issue-<their number>:audit`, then `git switch audit`. Run `npm run verify`. Follow every `Met` into the test, the log and the video: does it prove what **your** criterion says? Check that only `.verification/` changed after the implementation commit. Then try to break one criterion, as in week 1's block B, and put it back with `git restore .`. Comment on your spec's issue with one line per criterion, and the break you tried. Then `git switch main` and `git branch -D audit`.
+   5. **Audit the delivery of yours** by Friday. In your island-hopper folder, on a clean `main`, fetch it: `git fetch https://github.com/<recipient>/island-hopper issue-<their number>:audit`, then `git switch audit`. Run `npm run verify`. Follow every `Met` into the test, the log and the video: does it prove what **your** criterion says? Check that the code doesn't change after the evidence. Then try to break one criterion, as in week 1's block B, and put it back with `git restore .`. Comment on your spec's issue with one line per criterion, and the break you tried. Then `git switch main` and `git branch -D audit`.
    6. **Fix what your auditor found** in your pack.
 5. Take the **mystery-issue test**: your facilitator posts a new spec in island-hopper at the start of the week. Copy it into your fork, and see if your pack delivers it without changes. Note what broke.
 

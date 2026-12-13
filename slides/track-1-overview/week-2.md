@@ -437,7 +437,7 @@ Likeliest snag: "unknown command". Reinstall the pack after adding the skill. If
 
 <div class="label">Every pack, on any project</div>
 <div class="pf-step"><span class="pf-n">✅</span><div><strong><code>verify.log</code></strong> The full output of the last <code>verify</code> run, pass or fail</div><span class="pf-when">basic pack</span></div>
-<div class="pf-step"><span class="pf-n">📄</span><div><strong><code>report.md</code></strong> A row per criterion: result, type, evidence. <em>Week 2 adds</em> run details: issue, commit, pack, model, date, toolchain</div><span class="pf-when">basic pack</span><span class="pf-when new">+ week 2</span></div>
+<div class="pf-step"><span class="pf-n">📄</span><div><strong><code>report.md</code></strong> A row per criterion: result, type, evidence. <em>Week 2 adds</em> run details: issue, pack, version, date</div><span class="pf-when">basic pack</span><span class="pf-when new">+ week 2</span></div>
 <div class="pf-step"><span class="pf-n">📐</span><div><strong><code>plan.md</code>, <code>tasks.md</code></strong> Before any code: how each criterion is met and the test that proves it, then a checklist</div><span class="pf-when wk1">you, week 1</span></div>
 <div class="pf-step"><span class="pf-n">🎬</span><div><strong>Meaningful runtime evidence</strong> A screenshot per visible criterion and a video, desktop and 320 px, paced, with captions you can read. A voiceover for extra points</div><span class="pf-when new">week 2</span></div>
 <div class="pf-step"><span class="pf-n">🕒</span><div><strong><code>ledger.md</code></strong> A row as each step ends: time, step, action, result. The pack's memory between sessions</div><span class="pf-when new">week 2</span></div>
@@ -469,7 +469,7 @@ The videos exist but run too fast to follow: block C paces the recorder ("Videos
 Tests are the strongest evidence and live in the code; the report points at them. A video shows one run of one path, and can't show what you can't see, like what's on the clipboard.
 No transcript: it can hold tokens and private paths, and forks are public.
 The ledger is the pack's memory: next week an answer may come a day later, and a new session carries on from it. Never delete a row.
-Code, then evidence: a file can't hold its own commit's SHA, so the report names the implementation commit, and only .verification/ may change after it. git ls-tree catches a missing file or one a .gitignore rule dropped.
+Code, then evidence: the code and tests are committed first, and nothing outside .verification/ may change after the evidence. git ls-tree catches a missing file or one a .gitignore rule dropped.
 -->
 
 ---
@@ -491,9 +491,9 @@ Code, then evidence: a file can't hold its own commit's SHA, so the report names
 | 4 | Met | runtime | Copy works |
 | 6 | Not&nbsp;verified | | |
 
-<div class="label">The branch · the report names <code>a1b2</code> as the implementation commit</div>
+<div class="label">The branch</div>
 
-<div class="prompt-link text-xs">git log --oneline<br/>c3d4 Deliver #1: report and evidence<br/>b2c3 Fix the 320 px layout<br/>a1b2 Deliver #1: postcard and tests</div>
+<div class="prompt-link text-xs">git log --oneline<br/>c3d4 Fix the 320 px layout<br/>b2c3 Deliver #1: report and evidence<br/>a1b2 Deliver #1: postcard and tests</div>
 
 </div>
 <div>
@@ -504,7 +504,7 @@ Code, then evidence: a file can't hold its own commit's SHA, so the report names
 <div v-click>Row 4: "Copy works" is the agent's word, not evidence</div>
 <div v-click>Row 6: no reason given for <code>Not verified</code></div>
 <div v-click>Criteria 5 and 7 have no row at all</div>
-<div v-click><code>b2c3</code> changes the app <strong>after</strong> the implementation commit</div>
+<div v-click><code>c3d4</code> changes the app <strong>after</strong> the evidence</div>
 <div v-click>✅ Row 3 is the goal: open the test, see it pass in the log, watch it in the video. Nobody has to take the agent's word for it</div>
 </div>
 
@@ -512,7 +512,7 @@ Code, then evidence: a file can't hold its own commit's SHA, so the report names
 </div>
 
 <!--
-~3:00. The table is the same as week 1's; what changes is that Friday checks it. Run details at the top are facts the pack can look up; tokens and times you stepped in go in NOTES.md and the Reflection.
+~3:00. The table is the same as week 1's; what changes is that Friday checks it. Run details at the top are just the issue link, pack name and version, and the date; tokens and times you stepped in go in NOTES.md and the Reflection.
 Give the room a minute to call out faults, then reveal them one at a time, and row 3 last as the example to copy.
 Row 4: to check "Copy works" you'd have to read the code yourself. The last fault: b2c3 changes the app after the commit the report names, so the evidence no longer describes the code on the branch.
 -->
@@ -649,7 +649,7 @@ The grade arrives as a pull request, and Most Improved is measured from it.
 <div class="note" v-click>Not sure about a <code>Met</code>? Write <code>Not verified</code>, and say why. It costs a little. A false <code>Met</code> costs a lot.</div>
 
 <!--
-~1:30. Tell people now, so nobody learns it from their grade. The commit order isn't part of the gate, but run details lose points if anything except .verification/ changes after the implementation commit.
+~1:30. Tell people now, so nobody learns it from their grade. The commit order isn't part of the gate, but it loses 2 points if the code changes after the evidence.
 Rubric changes this week: the rules are graded on the delivery skill and the skills it uses, and 🧩 Modular means splitting /deliver-item. /grill-spec counts for neither.
 -->
 
@@ -739,7 +739,7 @@ Your spec fixed and ready to swap. The check, then your baseline grade.
 <div class="where"><span class="where-n">1</span> Your delivery <span class="where-run">issue-&lt;s&gt;</span></div>
 <div class="item">☐ Every criterion has a result, a type and evidence</div>
 <div class="item">☐ No <code>Met</code> without evidence</div>
-<div class="item">☐ Only <code>.verification/</code> changed after the implementation commit</div>
+<div class="item">☐ The code doesn't change after the evidence</div>
 <div class="item">☐ Every item committed in <code>.verification/issue-&lt;s&gt;/</code></div>
 <div class="item">☐ Your fork's <code>main</code> records videos you can follow</div>
 </div>

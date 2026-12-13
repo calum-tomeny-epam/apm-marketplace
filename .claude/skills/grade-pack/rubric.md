@@ -1,6 +1,6 @@
 # Grading rubric
 
-A grade is out of **100**. It is based on one real run, and every point needs evidence that a reviewer can find. The required parts come from [Improving your pack](../../../docs/improving-your-pack.md#required-the-evidence-every-pack-must-leave). Stack-specific items (the verify command, what counts as runtime evidence, which toolchain versions to record) come from the **stack adapter** in the island-hopper repository's `AGENTS.md`, read from upstream at the delivery's base commit, never from the participant's branch.
+A grade is out of **100**. It is based on one real run, and every point needs evidence that a reviewer can find. The required parts come from [Improving your pack](../../../docs/improving-your-pack.md#required-the-evidence-every-pack-must-leave). Stack-specific items (the verify command and what counts as runtime evidence) come from the **stack adapter** in the island-hopper repository's `AGENTS.md`, read from upstream at the delivery's base commit, never from the participant's branch.
 
 ## A. Required evidence (50)
 
@@ -8,7 +8,8 @@ Only files committed on the delivery branch count.
 
 | Item | Points | Full marks when |
 | --- | --- | --- |
-| Run details in `report.md` | 10 | 2 points each: issue link and branch; implementation commit SHA (the commit with the code and tests, which the evidence is committed after: it must be part of the delivery branch, and the commits after it may change only `.verification/`); pack name and version; agent and model; date with the toolchain versions the adapter names (island-hopper: Node and npm) |
+| Run details in `report.md` | 8 | 2 points each: issue link; pack name; pack version; date |
+| Commit order | 2 | The implementation commit (the last commit that changes anything outside `.verification/`) comes before the last change to `report.md` and to `verify.log` |
 | Criteria table in `report.md` | 10 | Every acceptance criterion has a row with `Met`, `Not met` or `Not verified`, an evidence type (`test`, `runtime` or `static`) that matches the evidence, and specific evidence. Lose 2 for each missing or evidence-free row, and 1 for each row with no type or the wrong type. |
 | `ledger.md` | 10 | Timestamped rows for each stage. 5 if it exists but is clearly written after the fact, or skips stages. |
 | `verify.log` | 10 | The full output of the final run of the adapter's `verify` command, ending in a pass |
