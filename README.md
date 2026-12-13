@@ -162,7 +162,7 @@ Your pack drafts it, shows you the text, and creates it with `gh issue create` w
 
 Open **one** pull request from your fork's `main` into this repository's `main`. It changes **only your pack folder**. CI checks that every pack installs and provides `/deliver-item`.
 
-Open it in week 4 of the [curriculum](docs/curriculum.md), when you ask for your grade. Until then, keep your pack on your fork's `main`. Each new version you push there after that updates the same pull request, and CI runs again. When you push a new version, update the version in the pull request description too. During the course, others install your pack from your fork (step 3).
+Open it at the end of week 4 of the [curriculum](docs/curriculum.md), after your grade. Until then, keep your pack on your fork's `main`: that's where others install it from (step 3) and where the grader reads it (step 7). Each new version you push there after that updates the same pull request, and CI runs again. When you push a new version, update the version in the pull request description too.
 
 At the end of the course, maintainers merge the pull requests and add every finished pack to the marketplace in one go. After that, anyone can install it by name:
 
@@ -184,15 +184,15 @@ git add apm.yml .claude-plugin/marketplace.json
 git commit -m "List the course's packs in the marketplace"
 ```
 
-Run the `add` or `set` line once per pack before `apm pack`. Packs that aren't listed or merged yet still work in the course: CI installs them from their folders in the pull request, and the grader checks the pull request out.
+Run the `add` or `set` line once per pack before `apm pack`. Packs that aren't listed or merged yet still work in the course: participants install them from each other's forks, and the grader reads them from the fork's `main`.
 
 </details>
 
 ## Step 7: Get graded
 
-Ask a maintainer for a grade, giving your pack name, its version, the link to your pull request, and the link to your pushed delivery branch. They run `/grade-pack` in this repository. It checks your evidence, re-runs the project's verify command on your delivery, scores it out of 100, awards badges and a rank, and opens a pull request with your grade.
+Push your pack to your fork's `main`, then ask a maintainer for a grade, giving your pack name, its version, and the link to your pushed delivery branch. They run `/grade-pack` in this repository. It reads your pack from your fork's `main`, checks your evidence, re-runs the project's verify command on your delivery, scores it out of 100, awards badges and a rank, and opens a pull request with your grade.
 
-See the **[🏆 Leaderboard](LEADERBOARD.md)** and [how grading works](grades/README.md). Each new version of your pack can be graded again: push it to your pull request first.
+See the **[🏆 Leaderboard](LEADERBOARD.md)** and [how grading works](grades/README.md). Each new version of your pack can be graded again: push it to your fork's `main` first.
 
 ## Repository layout
 

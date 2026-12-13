@@ -408,14 +408,14 @@ Prepare before the session: the plain-prompt branch (new session, basic pack uni
 
 <div class="vocab">
 <div v-click><strong>&lt;you&gt;</strong> Your GitHub username, so every pack has its own name.</div>
-<div v-click><strong>Your fork's <code>main</code></strong> Work there. In week 2 you open one pull request from it.</div>
+<div v-click><strong>Your fork's <code>main</code></strong> Work there. It's where others install your pack from, and where the grader reads it.</div>
 <div v-click><strong><code>NOTES.md</code></strong> Comes with the basic pack, so your copy has it. It holds your run review and change log.</div>
 <div v-click><strong>Not published</strong> Only the folders under <code>includes:</code> in <code>apm.yml</code> ship with your pack.</div>
 </div>
 
 <!--
 ~3:00. README steps 2 and 3. Use your GitHub username in the folder name, and make name in apm.yml match the folder.
-Work on your fork's main. You'll open one pull request from it in week 2, and every new version you push updates that same pull request. No pull request this week.
+Work on your fork's main, and push each version there: nobody opens a pull request until the end of week 4.
 -->
 
 ---

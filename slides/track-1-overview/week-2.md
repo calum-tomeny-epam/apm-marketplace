@@ -609,7 +609,7 @@ Ask: why not let the agent write it from memory? Its closing summary is a claim.
 <div class="note" v-click>Not sure about a <code>Met</code>? Write <code>Not verified</code>, and say why. It costs a little. A false <code>Met</code> costs a lot.</div>
 
 <!--
-~1:30. Grading is in week 4, through your pack's pull request, but tell people now, so nobody learns it from their grade. Rubric: .claude/skills/grade-pack/rubric.md; short version in grades/README.md. The commit order isn't part of the gate, but it loses 2 points if the code changes after the evidence.
+~1:30. Grading is in week 4, from your fork's main, but tell people now, so nobody learns it from their grade. Rubric: .claude/skills/grade-pack/rubric.md; short version in grades/README.md. The commit order isn't part of the gate, but it loses 2 points if the code changes after the evidence.
 Rubric changes this week: the rules are graded on the delivery skill and the skills it uses, and 🧩 Modular means splitting /deliver-item. /grill-spec counts for neither.
 -->
 
@@ -718,7 +718,7 @@ Your spec fixed and ready to swap. The check, then feedback.
 </div>
 
 <!--
-~1:30. No grade this week: your pack stays on your fork's main, and you open its pull request and ask for a grade in week 4.
+~1:30. No grade this week. Your pack stays on your fork's main, as in week 1, and the grader reads it from there in week 4.
 -->
 
 ---

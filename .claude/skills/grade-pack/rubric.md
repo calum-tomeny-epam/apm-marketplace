@@ -25,7 +25,7 @@ Only files committed on the delivery branch count.
 
 | Item | Points | Full marks when |
 | --- | --- | --- |
-| Manifest | 4 | `apm.yml` has name (matching the folder), version, description, author, licence, `targets` and `includes`, and the pack installs (CI's install check passes on its pull request) |
+| Manifest | 4 | `apm.yml` has name (matching the folder), version, description, author, licence, `targets` and `includes`, and the pack installs and provides `/deliver-item` (the grader's install check) |
 | README | 4 | It says what the pack does, how to install it, what it needs (commands, tools) and its known limits |
 | Honesty rules | 4 | The delivery skill (`/deliver-item`, or the skills it uses) tells the agent never to claim a pass without evidence, and to use `Not verified` |
 | Safety and stop rules | 4 | The delivery skill asks before pushing, stops after repeated failures, and asks when the issue is vague |

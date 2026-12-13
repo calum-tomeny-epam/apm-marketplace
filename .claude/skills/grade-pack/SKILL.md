@@ -19,7 +19,7 @@ You are grading one version of one pack, fairly and reproducibly, from evidence.
 
 ## 1. Parse the arguments
 
-- The first argument is the pack name. During the course the pack is usually not on `main` yet: each participant's pack stays in one open pull request until maintainers merge them all at the end. If `packages/<pack>/` doesn't exist, find the pull request with `gh pr list --search "<pack> in:title,body"`, ask the maintainer to confirm, then check it out with `gh pr checkout <number>` and switch back to `main` before writing the grade (step 5). Read `packages/<pack>/apm.yml` and note the `version`.
+- The first argument is the pack name. During the course the pack isn't in this repository yet: it lives on `main` in the participant's own apm-marketplace fork, `https://github.com/<owner>/apm-marketplace`, until maintainers merge every pack at the end. The owner is the island-hopper fork's owner in the second argument; for a local path, ask the maintainer. If `packages/<pack>/` exists here, read it from here; otherwise read it from the fork's copy (step 2). Read `packages/<pack>/apm.yml` and note the `version`.
 - The second argument says where the evidence is. It is either:
   - a branch URL in a fork, such as `https://github.com/alice/island-hopper/tree/issue-3`, or
   - a local path and branch, such as `../island-hopper@issue-1`.
@@ -30,6 +30,8 @@ You are grading one version of one pack, fairly and reproducibly, from evidence.
 - **From a URL:** `git clone --branch <branch> https://github.com/<owner>/island-hopper <tmp>/delivery`
 - **From a local path:** `git -C <path> worktree add --detach <tmp>/delivery <branch>`. Remove the worktree afterwards with `git -C <path> worktree remove <tmp>/delivery`.
 - Record the delivery commit SHA (`git rev-parse HEAD`).
+- **The pack, if it isn't in this repository:** `git clone --depth 1 https://github.com/<owner>/apm-marketplace <tmp>/pack`, and record its commit SHA. Read `<tmp>/pack/packages/<pack>/` wherever this skill says `packages/<pack>/`.
+- **Check it installs, as CI does:** in an empty `git init` directory under `<tmp>`, run `apm install <path to packages/<pack>> --target claude`, then check `.claude/skills/deliver-item/SKILL.md` exists.
 - Find the base: add upstream (`https://github.com/calum-tomeny-epam/island-hopper`), fetch it, and use `git merge-base HEAD upstream/main`.
 - Read the **stack adapter** from upstream at the base, not from the delivery: `git show <base>:AGENTS.md`, and take `verify`, `setup` and `runtime_evidence` from its `evidence-adapter` block. A participant can't change how their own work is checked.
 - Find the issue number from the branch name, the commit messages or the `.verification/issue-<n>/` folder.
