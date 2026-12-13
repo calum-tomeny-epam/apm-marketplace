@@ -665,7 +665,7 @@ Rubric changes this week: the rules are graded on the delivery skill and the ski
 
 <div v-click><span class="t">1¾ h</span><div><strong>C · Show it working</strong> Fix the evidence videos, then record your feature</div><span class="push-tag">📤 island-hopper <code>main</code></span></div>
 
-<div v-click><span class="t">1¼ h</span><div><strong>D · Baseline and ship</strong> One frozen run for your week 3 numbers, then fix your spec, Reflection, pull request, baseline grade</div><span class="push-tag">📤 <code>issue-&lt;s&gt;</code> · PR · issues</span></div>
+<div v-click><span class="t">1¼ h</span><div><strong>D · Baseline and ship</strong> One frozen run for your week 3 numbers and its Reflection, then fix your spec, pull request, baseline grade</div><span class="push-tag">📤 <code>issue-&lt;s&gt;</code> · PR · issues</span></div>
 
 </div>
 

@@ -219,7 +219,7 @@ About seven and a half hours of work, plus Monday's session:
 | A. Write your spec | 1 hour 30 minutes | Post a spec as an issue, and write a `/grill-spec` skill that questions you about it and updates it |
 | B. Close the gap | 3 hours | Add the evidence your pack doesn't leave yet, teach it to wait for an answer, then tidy the skill |
 | C. Show it working | 1 hour 45 minutes | Make island-hopper's evidence videos followable, then record your feature |
-| D. Baseline and ship | 1 hour 15 minutes | Deliver your spec with a frozen version, fix the spec, then your first Reflection, your pack's pull request and a baseline grade |
+| D. Baseline and ship | 1 hour 15 minutes | Deliver your spec with a frozen version and raise your first Reflection, then fix the spec, open your pack's pull request and ask for a baseline grade |
 
 **Your pack:** carry on from week 1, on your apm-marketplace fork's `main`.
 
@@ -321,17 +321,14 @@ Week 1's videos run too fast to follow, and a video nobody can follow proves not
 
 ### D. Baseline and ship (1 hour 15 minutes)
 
-1. **Freeze a version** that meets blocks B and C's **Done when**, and don't change it this block.
-2. **Run it on your spec** in a new session. When it stops at its question, answer on the issue, and carry on in a new session. Note the time, the times you stepped in, and the tokens from `/usage` (**Session**) for both sessions, added together: the Reflection asks for them.
-3. **Say yes to its Reflection.** This is the run it's for. If your pack doesn't offer one, don't raise it by hand: fix that step in your pack, and have it raise the Reflection for this run.
-4. **Check the folder is complete:** `git ls-tree -r --name-only HEAD .verification/issue-<s>/` lists everything in [What's new](#whats-new-in-verification-this-week), with screenshots and a video at both sizes.
-5. 📤 **Push it:** `git push -u origin issue-<s>`, then `git switch main`.
-6. **Compare.** Your week 1 runs showed how far two runs of the same version drift apart: a week 3 change has to beat that gap to mean anything. And what did the proof cost, compared with `own-pack-run-1`?
-7. **Fix your spec** from what your pack asked, guessed and got wrong, and add any question `/grill-spec` missed to the skill. 📤 Edit the issue, and comment what you changed and why. This is the version someone else gets.
-8. **Open your pack's pull request** ([README, step 6](../README.md#step-6-share-your-pack)). It's the only one you open: it stays open for the rest of the course, and each version you push updates it.
-9. **Ask for a baseline grade** ([README, step 7](../README.md#step-7-get-graded)) on the `issue-<s>` run. Expect a modest score: the stretch badges come later.
+1. **Freeze and run.** Freeze a version that meets blocks B and C's **Done when**, and run it on your spec in a new session. When it stops at its question, answer on the issue, and carry on in a new session. Note the time, the times you stepped in, and the tokens from `/usage` (**Session**) for both sessions, added together: the Reflection asks for them.
+2. **Say yes to its Reflection**, and check its `git ls-tree` check reports nothing missing. If it offers no Reflection or something is missing, the version doesn't meet block B yet: fix it, freeze again and rerun. Don't raise the Reflection by hand.
+3. 📤 **Push it:** `git push -u origin issue-<s>`, then `git switch main`.
+4. **Fix your spec** from what your pack asked, guessed and got wrong, and add any question `/grill-spec` missed to the skill. 📤 Edit the issue, and comment what you changed and why. This is the version someone else gets.
+5. **Open your pack's pull request** ([README, step 6](../README.md#step-6-share-your-pack)). It's the only one you open: it stays open for the rest of the course, and each version you push updates it.
+6. **Ask for a baseline grade** ([README, step 7](../README.md#step-7-get-graded)) on the `issue-<s>` run. Expect a modest score: the stretch badges come later.
 
-**Write in `NOTES.md`:** section 2D: the run's tokens, time and interventions, and what the proof cost: they're your baseline for week 3. And what you changed in your spec, and why.
+**Write in `NOTES.md`:** section 2D: the run's tokens, time and interventions: they're your baseline for week 3. What the proof cost compared with `own-pack-run-1`, and whether the gap is bigger than the drift between your two week 1 runs: a week 3 change has to beat that drift to mean anything. And what you changed in your spec, and why.
 
 **Done when:** `issue-<s>` is pushed with everything in the Required list, its Reflection is raised, its numbers are in your notes, your spec is fixed for next week, your pull request is open, and you've asked for a grade.
 
