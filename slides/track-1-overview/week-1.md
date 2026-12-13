@@ -415,7 +415,7 @@ Prepare before the session: the plain-prompt branch (new session, basic pack uni
 
 <!--
 ~3:00. README steps 2 and 3. Use your GitHub username in the folder name, and make name in apm.yml match the folder.
-Work on your fork's main, and push each version there: nobody opens a pull request until the end of week 4.
+Work on your fork's main, and push each version there: there's no pull request to open.
 -->
 
 ---
@@ -605,7 +605,7 @@ An automated check of your forks, then <strong>feedback</strong> on anything to 
 <div class="item">☐ What the project's <code>AGENTS.md</code> tells the agent</div>
 <div class="item">☐ What a pack adds over a plain prompt, with your control run as evidence</div>
 <div class="where mt-4"><span class="where-n">⏳</span> Not yet</div>
-<div class="item">Pull request, Reflection issue and grade: they start in week 2</div>
+<div class="item">Reflection issue: it starts in week 2, and the grade in week 4</div>
 </div>
 
 </div>

@@ -19,7 +19,7 @@ You are grading one version of one pack, fairly and reproducibly, from evidence.
 
 ## 1. Parse the arguments
 
-- The first argument is the pack name. During the course the pack isn't in this repository yet: it lives on `main` in the participant's own apm-marketplace fork, `https://github.com/<owner>/apm-marketplace`, until maintainers merge every pack at the end. The owner is the island-hopper fork's owner in the second argument; for a local path, ask the maintainer. If `packages/<pack>/` exists here, read it from here; otherwise read it from the fork's copy (step 2). Read `packages/<pack>/apm.yml` and note the `version`.
+- The first argument is the pack name. During the course the pack isn't in this repository yet: it lives on `main` in the participant's own apm-marketplace fork, `https://github.com/<owner>/apm-marketplace`, until maintainers copy every pack in at the end. The owner is the island-hopper fork's owner in the second argument; for a local path, ask the maintainer. If `packages/<pack>/` exists here, read it from here; otherwise read it from the fork's copy (step 2). Read `packages/<pack>/apm.yml` and note the `version`.
 - The second argument says where the evidence is. It is either:
   - a branch URL in a fork, such as `https://github.com/alice/island-hopper/tree/issue-3`, or
   - a local path and branch, such as `../island-hopper@issue-1`.

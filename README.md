@@ -94,7 +94,7 @@ Never merge a delivery branch into `main`. Every run starts from the same `main`
 
 ## Step 2: Make your own pack
 
-1. **Fork this repository** and clone your fork next to your island-hopper fork. Work on your fork's `main`: it's the branch your pull request comes from (step 6).
+1. **Fork this repository** and clone your fork next to your island-hopper fork. Work on your fork's `main`: it's where your pack is shared from (step 6).
 2. **Copy the basic pack** as your starting point, using your GitHub username:
 
    ```sh
@@ -103,7 +103,7 @@ Never merge a delivery branch into `main`. Every run starts from the same `main`
 
 3. **Edit `packages/<github-user>-delivery-pack/apm.yml`**: change `name` to match the folder, and set `version` to `0.1.0`, `description` and `author`.
 
-Don't edit the root `apm.yml` or `.claude-plugin/marketplace.json`. Maintainers list everyone's pack there at the end of the course (step 6), so people's pull requests don't conflict with each other.
+Don't edit the root `apm.yml` or `.claude-plugin/marketplace.json`. Maintainers list everyone's pack there at the end of the course (step 6), so packs don't conflict with each other.
 
 ## Step 3: Install it while you work on it
 
@@ -160,11 +160,9 @@ Your pack drafts it, shows you the text, and creates it with `gh issue create` w
 
 ## Step 6: Share your pack
 
-Open **one** pull request from your fork's `main` into this repository's `main`. It changes **only your pack folder**. CI checks that every pack installs and provides `/deliver-item`.
+Push each version of your pack to your fork's `main`, changing **only your pack folder**. That's how you share it: others install it from there (step 3), and the grader reads it there (step 7). Don't open a pull request.
 
-Open it at the end of week 4 of the [curriculum](docs/curriculum.md), after your grade. Until then, keep your pack on your fork's `main`: that's where others install it from (step 3) and where the grader reads it (step 7). Each new version you push there after that updates the same pull request, and CI runs again. When you push a new version, update the version in the pull request description too.
-
-At the end of the course, maintainers merge the pull requests and add every finished pack to the marketplace in one go. After that, anyone can install it by name:
+At the end of the course, maintainers copy every finished pack from its fork into this repository and add them all to the marketplace in one go. After that, anyone can install it by name:
 
 ```sh
 apm marketplace update apm-marketplace
@@ -174,17 +172,18 @@ apm install <github-user>-delivery-pack@apm-marketplace --target claude
 <details>
 <summary>For maintainers: listing the packs at the end of the course</summary>
 
-Merge the pack pull requests. Then, on an up-to-date `main`, register each new pack, or update an existing pack's version, then regenerate the catalogue and commit both files in one commit:
+On an up-to-date `main`, copy in each finished pack from its owner's fork. Then register each new pack, or update an existing pack's version, regenerate the catalogue, and commit it all in one commit:
 
 ```sh
+git fetch https://github.com/<owner>/apm-marketplace main && git checkout FETCH_HEAD -- packages/<pack>   # each pack
 apm marketplace package add ./packages/<pack> --name <pack> --version <version> --no-verify   # new pack
 apm marketplace package set <pack> --version <version>                                        # new version
 apm pack --offline
-git add apm.yml .claude-plugin/marketplace.json
+git add packages apm.yml .claude-plugin/marketplace.json
 git commit -m "List the course's packs in the marketplace"
 ```
 
-Run the `add` or `set` line once per pack before `apm pack`. Packs that aren't listed or merged yet still work in the course: participants install them from each other's forks, and the grader reads them from the fork's `main`.
+Run the `fetch` and `add` or `set` lines once per pack before `apm pack`, and check each pack's folder before you commit it: CI then checks every pack installs and provides `/deliver-item`. Packs that aren't listed yet still work in the course: participants install them from each other's forks, and the grader reads them from the fork's `main`.
 
 </details>
 
@@ -208,7 +207,7 @@ tests/                             Tests for the evidence hook, run by CI
 grades/                            One grade file per graded pack version
 LEADERBOARD.md                     Generated from grades/
 .claude/skills/grade-pack/         The maintainers' grading skill and rubric
-.github/                           CI, pull request and reflection templates
+.github/                           CI and the reflection template
 ```
 
 ## A word on safety
