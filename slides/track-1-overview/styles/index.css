@@ -155,6 +155,8 @@
 
 /* Weekly rhythm */
 .rhythm { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 1.5rem; }
+.rhythm.four { grid-template-columns: repeat(4, 1fr); gap: 0.9rem; }
+.rhythm.four .dname { font-size: 1.6rem; }
 .day { background: var(--sand); border-radius: 14px; padding: 1.1rem 1.2rem; border-top: 6px solid var(--rust); }
 .day:nth-child(2) { background: var(--foam); border-top-color: var(--sea); }
 .day:nth-child(3) { background: #eaf4ec; border-top-color: #2f8a5b; }
@@ -822,3 +824,15 @@
 /* Reflection */
 .reflect p { font-size: 0.82rem; margin-bottom: 0.4rem; }
 .reflect .stage { font-size: 0.8rem; }
+
+/* Week 3: the pack split into agents, with code between the steps */
+.split { display: grid; grid-template-columns: 7.5rem 1fr 1fr; gap: 0.35rem 0.8rem; align-items: stretch; font-size: 0.76rem; line-height: 1.35; }
+.split .sh { font-size: 0.62rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.split .st { font-weight: 700; color: var(--navy); display: flex; align-items: center; gap: 0.4rem; }
+.split .st .n { background: var(--navy); color: #ffffff; border-radius: 999px; min-width: 1.4rem; height: 1.4rem; display: grid; place-items: center; font-size: 0.7rem; }
+.split .ag { background: var(--foam); border-radius: 8px; padding: 0.3rem 0.6rem; color: var(--navy); }
+.split .ag .m { float: right; font-size: 0.62rem; font-weight: 700; background: #ffffff; border-radius: 999px; padding: 0 0.45rem; color: var(--sea); }
+.split .code { background: var(--sand); border-radius: 8px; padding: 0.3rem 0.6rem; }
+.split .gate { background: #eaf4ec; border-left: 4px solid #2f8a5b; border-radius: 8px; padding: 0.3rem 0.6rem; }
+.split .none { color: var(--muted); padding: 0.3rem 0.6rem; }
+.hope { color: var(--rust); font-weight: 700; }
