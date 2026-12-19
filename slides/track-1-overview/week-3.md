@@ -745,8 +745,8 @@ class: demo
 <div>
 
 <div class="prompt-box">
-<div class="prompt-title">docs/examples/grill-eval</div>
-<code>python run_eval.py --variants before after --trials 3</code>
+<div class="prompt-title">From the apm-marketplace folder</div>
+<code>python docs/examples/grill-eval/run_eval.py --variants before after --trials 3</code>
 </div>
 
 <div class="small">18 runs, four at a time, on Sonnet: about three minutes. Each one is <code>claude -p</code> in its own temporary folder.</div>
@@ -778,7 +778,7 @@ class: demo
 <!--
 ~4:00. Start it at the top of the slide, so it finishes while you talk. Sign in first: claude auth status.
 If a trial of "after" fails, that's the best outcome for teaching: open its gh-log and stream, and find why. Is it the skill, or noise? Three trials is the smallest number where you can tell.
-If anything goes wrong live, re-grade a saved run instead: python run_eval.py --grade results/<time>.
+If anything goes wrong live, re-grade a saved run instead: python docs/examples/grill-eval/run_eval.py --grade docs/examples/grill-eval/results/<time>. Results always land in docs/examples/grill-eval/results/, wherever you run it from.
 -->
 
 ---
